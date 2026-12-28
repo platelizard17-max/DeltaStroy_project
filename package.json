@@ -1,0 +1,15 @@
+{
+  "name": "delta-stroy-proekt",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.1"
+  }
+}

@@ -1,0 +1,2396 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Проектирование зданий и инженерных систем — ДельтаСтройПроект</title>
+<meta name="description" content="ДельтаСтройПроект разрабатывает проектную и рабочую документацию для зданий и инженерных систем. Проектирование, сопровождение и техническое обследование по всей России.">
+<link rel="canonical" href="https://example.org/">
+<style>
+  @font-face { font-family:"Playfair Display"; font-style:normal; font-weight:700; font-display:swap; src:url("playfair-display-cyrillic-700-normal.woff2") format("woff2"); unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+  @font-face { font-family:"Playfair Display"; font-style:normal; font-weight:700; font-display:swap; src:url("playfair-display-latin-700-normal.woff2") format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family:"Open Sans"; font-style:normal; font-weight:400; font-display:swap; src:url("open-sans-cyrillic-400-normal.woff2") format("woff2"); unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+  @font-face { font-family:"Open Sans"; font-style:normal; font-weight:400; font-display:swap; src:url("open-sans-latin-400-normal.woff2") format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family:"Open Sans"; font-style:normal; font-weight:700; font-display:swap; src:url("open-sans-cyrillic-700-normal.woff2") format("woff2"); unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+  @font-face { font-family:"Open Sans"; font-style:normal; font-weight:700; font-display:swap; src:url("open-sans-latin-700-normal.woff2") format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family:"Poppins"; font-style:normal; font-weight:400; font-display:swap; src:url("poppins-latin-400-normal.woff2") format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family:"Poppins"; font-style:normal; font-weight:700; font-display:swap; src:url("poppins-latin-700-normal.woff2") format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root{--wine:#731f24;--dark:#2d0c10;--soft-white:#f5e9e6;--ink:#291e20;--paper:#f6f3ef}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Open Sans",sans-serif}a{color:inherit}h1,h2,h3,.brand{font-family:"Playfair Display",serif;line-height:1.1;margin:0}h1{font-size:clamp(2.55rem,5.5vw,5.1rem);letter-spacing:-.045em;max-width:880px}h2{font-size:clamp(2rem,4vw,3.65rem);letter-spacing:-.035em}h3{font-size:1.65rem}p{max-width:65ch}img{display:block;max-width:100%}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}header,footer{background:var(--dark);color:white}header{position:sticky;top:0;z-index:10}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:14px}
+.menu-toggle{display:none}
+header nav{justify-content:flex-end;font-size:.9rem;font-weight:400}
+.brand{font-weight:700;text-decoration:none;font-size:1.55rem}
+header .brand{font-size:clamp(1.5rem,2.3vw,2rem)}nav{display:flex;flex-wrap:wrap;gap:8px 24px}nav a{text-decoration:none}nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}.hero,.section{padding-block:clamp(48px,8vw,105px)}.hero{background:linear-gradient(120deg,#faf8f5,#e6dfdc);position:relative;overflow:hidden}.hero .wrap{position:relative}.watermark{position:absolute;right:-65px;top:50%;transform:translateY(-50%);width:min(47%,510px);opacity:.12;pointer-events:none}.hero .content{position:relative}.hero h1{letter-spacing:.005em;line-height:1.15}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.82rem;color:var(--wine);margin:0 0 20px}.hero p:not(.eyebrow){font-size:1.15rem;margin:22px 0 28px;max-width:49ch}.button{display:inline-block;background:var(--wine);color:#fff;border:1px solid transparent;border-radius:6px;padding:12px 19px;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}.button:hover{background:#552025}.outline{background:transparent;color:var(--wine);border-color:var(--wine)}.outline:hover{color:white}.band{background:linear-gradient(115deg,#791f24,var(--dark));color:#fff}.band .eyebrow{color:var(--soft-white)}.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,72px);align-items:center}#about .split{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.split img,.photo{width:100%;aspect-ratio:1.55;object-fit:cover;border-radius:10px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}.card{background:linear-gradient(130deg,#741f24,#401016);color:white;padding:27px;border-radius:10px}
+.card p{color:#f5e9e6;margin-bottom:0}.project{position:relative;display:block;border-radius:10px;overflow:hidden;background:var(--dark);color:white;text-decoration:none;max-width:540px;margin:25px 0}.project:hover h3{text-decoration:underline}.project img{width:100%;aspect-ratio:2.05;object-fit:cover}.project div{padding:20px}.project small{color:var(--soft-white);font-family:"Poppins","Open Sans",sans-serif}.project h3{margin-top:7px;font-family:"Poppins","Open Sans",sans-serif}.light{background:#eae4df}.stack>*+*{margin-top:18px}.form{background:#fff;color:var(--ink);border-radius:10px;padding:clamp(16px,4vw,30px);display:grid;gap:14px;max-width:660px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:grid;gap:5px;font-weight:700;font-size:.92rem;min-width:0}input,textarea{width:100%;min-width:0;padding:10px;border:1px solid #cbbdbd;border-radius:5px;background:#fff;color:var(--ink);font:inherit}textarea{resize:vertical;min-height:95px}.muted{color:#655c5e;font-size:.9rem;margin:0}#status{margin:0;font-weight:700}#status:empty{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}:focus-visible{outline:3px solid #a15861;outline-offset:4px}footer small{color:#e4d1ce}button:disabled{opacity:.65;cursor:wait}
+.service-detail{padding:clamp(20px,4vw,32px);border:1px solid #ded3cf;border-radius:10px;background:#fff}
+.service-detail h2{font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.02em}
+.service-detail ul{margin:14px 0 0;padding-inline-start:22px}
+.service-detail li+li{margin-top:6px}
+.services-cta{margin-top:28px}
+#status[data-state="error"]{color:#9b2226}
+#status[data-state="success"]{
+  padding:14px 16px;
+  border:1px solid #8bb79f;
+  border-radius:8px;
+  background:#eaf5ee;
+  color:#184d35;
+  overflow-wrap:anywhere;
+}
+@media(max-width:660px){
+  .wrap{width:calc(100% - 32px)}
+  header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;padding-block:10px}
+  header .brand{font-size:clamp(1.05rem,4.8vw,1.5rem)}
+  .menu-toggle[aria-expanded]{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .55rem;border:1px solid #ffffff55;border-radius:7px;background:transparent;color:inherit;font:inherit;font-size:.82rem;cursor:pointer}
+  .menu-toggle[aria-expanded="false"] + nav{display:none}
+  header nav{grid-column:1/-1;margin-top:8px;border-top:1px solid #ffffff33;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+  header nav a{display:flex;align-items:center;min-height:44px;font-size:.95rem}
+  .brand{font-size:clamp(1.25rem,6vw,1.55rem)}
+  .hero,.section{padding-block:40px}
+  h1{font-size:clamp(2rem,9vw,3.25rem);overflow-wrap:anywhere}
+  h2{font-size:clamp(1.75rem,7vw,2.4rem);overflow-wrap:anywhere}
+  .hero p:not(.eyebrow){font-size:1.05rem;margin:16px 0 24px}
+  .watermark{width:70%;right:-60px;opacity:.08}
+  .grid,.split,#about .split,.fields{grid-template-columns:minmax(0,1fr)}
+  .card{padding:20px}
+  .button{min-height:44px}
+  .form button{width:100%}
+  input,textarea{font-size:1rem}
+  footer a,.stack a{overflow-wrap:anywhere}
+}
+  .mgu-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap:1.25rem; }
+  .mgu-gallery figure { margin:0; }
+  .mgu-gallery img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; }
+  .mgu-gallery .mgu-gallery-illustration img { height:auto; background:#eee9e5; object-fit:contain; }
+  .mgu-gallery figcaption { margin-top:.45rem; }
+  body { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
+  main { flex:1; min-width:0; }
+  footer { font-size:.9rem; line-height:1.45; }
+  footer .footer-layout { display:grid; grid-template-columns:1.15fr 1fr 1fr; gap:clamp(1.25rem,4vw,3rem); padding-block:clamp(1.75rem,5vw,3.5rem); }
+  footer nav,.footer-contacts,.footer-company { display:grid; align-content:start; justify-items:start; gap:.65rem; }
+  .footer-company p { color:var(--soft-white); margin:0; }
+  .footer-brand { display:flex; align-items:center; gap:.45rem; }
+  .footer-brand img { flex:none; width:2rem; height:auto; filter:brightness(0) invert(1); }
+  footer .brand { font-size:clamp(1.05rem,1.5vw,1.3rem); line-height:1.15; }
+  .footer-social { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .footer-social a { display:grid; place-items:center; width:44px; min-height:44px; border:1px solid #ffffff55; border-radius:50%; }
+  .footer-social a:hover { background:#ffffff18; }
+  .footer-social svg { width:18px; height:18px; fill:currentColor; }
+  footer a { text-decoration:none; overflow-wrap:anywhere; }
+  footer a:hover, footer a:focus-visible { text-decoration:underline; text-underline-offset:.15em; }
+  @media(max-width:800px) {
+    footer .footer-layout { grid-template-columns:1fr 1fr; }
+    .footer-company { grid-column:1/-1; }
+  }
+  @media(max-width:520px) {
+    footer .footer-layout { grid-template-columns:minmax(0,1fr); }
+  }
+  .partners-grid { display:grid; gap:.75rem; margin-top:1.5rem; max-width:860px; }
+  .partner-card { display:grid; grid-template-columns:clamp(64px,12vw,124px) minmax(0,1fr); align-items:center; gap:.35rem 1rem; padding:.9rem; border:1px solid #e1d6d3; border-radius:10px; background:#fff; }
+  .partner-logo { display:grid; grid-row:span 2; place-items:center; min-height:66px; border-radius:6px; background:#f6f3ef; }
+  .partner-logo img { width:auto; height:auto; max-width:80%; max-height:76px; object-fit:contain; }
+  .partner-logo-dark { background:#2d0c10; }
+  .partner-logo-dark img { width:145px; }
+  .partner-card h2 { align-self:end; font-size:clamp(1.05rem,2.3vw,1.4rem); letter-spacing:normal; }
+  .partner-card p { align-self:start; margin:0; }
+  .inner-page { padding-block:clamp(28px,4vw,52px) clamp(40px,6vw,80px); }
+  .inner-page h1, .portfolio-page h1 { font-size:clamp(2rem,4.2vw,3.5rem); font-weight:500; letter-spacing:-.025em; color:#4b282c; }
+  .page-kicker { display:table; padding:.3rem .75rem; border-radius:2rem; background:#eedfdd; color:var(--wine); font-size:.85rem; margin:0 0 .75rem; }
+  .stack > .page-kicker + h1 { margin-top:0; }
+  .contact-grid .service-detail p:last-child { margin-bottom:0; }
+  .document-list { padding-inline-start:1.4rem; }
+  .document-list li + li { margin-top:.6rem; }
+  #request { padding-block:clamp(24px,4vw,48px); }
+  #request .wrap { max-width:760px; }
+  #request h2 { font:700 clamp(1.25rem,2.3vw,1.65rem)/1.25 "Open Sans",sans-serif; letter-spacing:normal; max-width:46ch; margin-bottom:1rem; }
+  #request .eyebrow { margin-bottom:.45rem; }
+  #request .form { background:transparent; color:inherit; padding:0; gap:.65rem; max-width:640px; }
+  #request .muted { color:var(--soft-white); }
+  #request :is(input:not([type=checkbox]),textarea) { background:#ffffff12; color:white; border-color:#ffffff66; }
+  #request :is(input,textarea)::placeholder { color:#f5e9e6bd; }
+  #request input[type=checkbox] { accent-color:var(--wine); }
+  #request .button { justify-self:start; width:auto; background:#fff; color:var(--wine); font-size:.875rem; padding:.55rem 1rem; min-height:44px; }
+  #request .button:not(:disabled):hover { background:var(--soft-white); }
+  #request :focus-visible { outline-color:#fff; }
+  #request #status[data-state="error"] { color:#fff; }
+  .file-drop { border:1px dashed #ffffff8c; border-radius:8px; padding:.7rem .85rem; }
+  .file-drop[data-dragging] { background:#ffffff18; border-color:#fff; }
+  .file-drop > span, .file-drop input { font-size:.85rem; }
+  .file-drop strong { font-weight:600; }
+  .hero .eyebrow,.request-eyebrow { text-transform:none; letter-spacing:normal; }
+  .hero .eyebrow { display:inline-block; padding:.35rem .8rem; border-radius:2rem; background:var(--wine); color:white; }
+  #about,#request,#services-overview,#portfolio-overview,#footer-contacts { scroll-margin-top:6rem; }
+  .hero-stats { display:flex; flex-wrap:wrap; gap:.6rem 1.5rem; margin-top:1.25rem; }
+  .hero-stats strong,.hero-stats span { display:block; }
+  .hero-stats strong { color:var(--wine); font-size:1.5rem; }
+  .home-services { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .home-services .service-detail { color:inherit; text-decoration:none; }
+  .home-services p { margin:.6rem 0 0; }
+  .home-completed { padding-block:clamp(32px,5vw,72px); }
+  .home-projects {
+    display:grid;
+    grid-auto-flow:column;
+    grid-auto-columns:calc((100% - 2rem) / 3);
+    gap:1rem;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    scroll-padding-inline:.25rem;
+    scrollbar-color:var(--wine) transparent;
+    padding:.4rem .25rem .75rem;
+  }
+  .home-projects > * { min-width:0; scroll-snap-align:start; }
+  .home-projects .project { margin:0; height:100%; position:relative; }
+  .home-projects .project img { aspect-ratio:4/3; object-fit:cover; }
+  .home-projects .project[href="#prityazhenie"] img { object-position:center 40%; }
+  .home-projects .project > div { padding:.65rem .85rem .8rem; }
+  .home-projects .project h3 { font:700 clamp(1rem,2vw,1.25rem)/1.25 "Open Sans",sans-serif; margin:.2rem 0; }
+  .home-projects .project p { margin:0; font-size:.875rem; }
+  .project-year { position:absolute; top:.6rem; left:.6rem; padding:.16rem .55rem; border-radius:.25rem; background:white; color:var(--dark); font-size:.8rem; font-weight:700; }
+  .project-controls { display:flex; justify-content:flex-end; gap:.5rem; margin-top:.5rem; }
+  .project-controls button { min-width:44px; min-height:44px; padding:0; }
+  @media(max-width:900px) {
+    .home-projects { grid-auto-columns:calc((100% - 1rem) / 2); }
+  }
+  @media(max-width:660px) {
+    .home-services { grid-template-columns:minmax(0,1fr); }
+    .home-projects { grid-auto-columns:100%; }
+  }
+  .gallery-viewer { width:100%; height:100%; max-width:none; max-height:none; margin:0; border:0; padding:0; background:#211217; color:white; }
+  .gallery-viewer::backdrop { background:#211217; }
+  .gallery-viewer[open] { display:grid; grid-template:1fr / 3rem minmax(0,1fr) 3rem; align-items:center; }
+  .gallery-viewer figure { display:grid; justify-items:center; gap:.6rem; margin:0; padding-block:3rem; min-width:0; text-align:center; }
+  .gallery-viewer img { width:auto; max-width:100%; max-height:calc(100dvh - 8rem); object-fit:contain; }
+  .gallery-viewer button { border:0; background:transparent; color:inherit; font:inherit; font-size:1.7rem; cursor:pointer; min-height:44px; }
+  .gallery-viewer .gallery-close { position:absolute; right:.5rem; top:.5rem; width:44px; }
+  .portfolio-projects .project { margin:0; height:100%; }
+  .portfolio-page:not([data-page="projects"]) > .wrap { max-width:1000px; }
+  .portfolio-page > .wrap > :is(.gallery-cover,.riga-cover) { display:block; }
+  [data-page="church-site"] .photo { aspect-ratio:4/3; object-position:center 70%; }
+  .portfolio-projects .project img { aspect-ratio:4/3; object-fit:contain; background:var(--paper); }
+  .riga-cover { display:block; }
+  .riga-cover img { width:100%; border-radius:10px; }
+  .school-testimonial { margin-inline:0; padding:.75rem 1rem; border-inline-start:3px solid var(--wine); background:#efe4e3; }
+  .school-testimonial p { margin:.35rem 0; }
+  .review-letter { margin-inline:0; }
+  .review-letter img { height:16rem; width:auto; object-fit:contain; }
+  .review-letter figcaption { margin-top:.5rem; }
+  .kolpino-gallery img { aspect-ratio: 3/4; }
+  .form label { font-weight:600; }
+  .form input, .form textarea, .form .consent-check { font-weight:400; }
+  .form .consent-check { display:flex; align-items:baseline; gap:8px; }
+  .consent-check input { width:auto; flex:none; }
+  .portfolio-page .wrap :is(h1, p),
+  [data-page="home"] .wrap :is(h1, p),
+  [data-page="home"] .hero p:not(.eyebrow) { max-width:100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    :is(.card, .project, .partner-card, .button, #form button, header nav a) {
+      transition: translate 180ms ease-out, box-shadow 180ms ease-out;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      :is(.card, .project, .partner-card):hover,
+      :is(.card, .partner-card):focus-within,
+      .project:focus-visible {
+        translate: 0 -4px;
+        box-shadow: 0 9px 22px #2d101526;
+      }
+
+      :is(.button, #form button, header nav a):not(:disabled):hover {
+        translate: 0 -2px;
+      }
+    }
+
+    :is(.project, .button, #form button, header nav a):not(:disabled):active {
+      translate: 0 1px;
+      box-shadow: none;
+    }
+  }
+  body > header { background:linear-gradient(105deg,#7c2425,#62201f); }
+  header .wrap { gap:.65rem 1.3rem; }
+  header .brand { margin-inline-end:auto; white-space:nowrap; }
+  .header-request { background:#fff; color:#631c20; white-space:nowrap; font-size:.84rem; padding:.55rem .85rem; }
+  .header-request:hover { background:#f5e9e6; }
+  [data-page="home"] { --home-light:linear-gradient(100deg,#fbfbfa,#c8c8c7); }
+  [data-page="home"] .wrap { max-width:1080px; }
+  [data-page="home"] .band { background:linear-gradient(105deg,#802526,#330a07); }
+  [data-page="home"] h2 { font-size:clamp(2rem,3.6vw,3.25rem); }
+  [data-page="home"] :is(.hero,#services-overview,.home-completed) { background:var(--home-light); }
+  [data-page="home"] .hero { padding-block:clamp(24px,3vw,42px) clamp(30px,3.6vw,54px); }
+  [data-page="home"] .hero h1 { max-width:25ch; font-size:clamp(2.2rem,3.5vw,3.4rem); letter-spacing:-.03em; }
+  [data-page="home"] .hero p:not(.eyebrow) { max-width:63ch; color:#504b4b; font-size:1rem; margin:1rem 0 1.4rem; }
+  [data-page="home"] .hero .eyebrow { margin-bottom:.8rem; }
+  [data-page="home"] .watermark { width:min(49%,540px); right:0; opacity:.16; }
+  .hero-stats { gap:.6rem 1.25rem; }
+  .hero-stats span { font-size:.875rem; }
+  #about .split { grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(18px,3vw,42px); }
+  #about .split img { aspect-ratio:1.38; border-radius:16px; }
+  #about p { line-height:1.45; }
+  #services-overview { padding-block:clamp(16px,2vw,28px) clamp(48px,6vw,86px); }
+  #services-overview :is(h2,.services-intro) { text-align:center; }
+  .services-intro,.home-completed .wrap > p { color:#504b4b; }
+  .home-services { max-width:830px; margin-inline:auto; gap:clamp(12px,2vw,24px); }
+  .home-services .service-detail { display:block; background:linear-gradient(165deg,#430d08,#872627); color:white; border:0; padding:clamp(16px,3vw,28px); }
+  .home-services h3 { font-size:clamp(1.2rem,2.2vw,1.55rem); text-align:center; }
+  .home-services ul { list-style:none; padding:0; margin:.9rem 0 0; font-size:.92rem; }
+  .home-services li { position:relative; padding-inline-start:1.35rem; }
+  .home-services li::before { content:"✓"; position:absolute; inset-inline-start:0; }
+  .home-completed .wrap > p { max-width:74ch; }
+  .home-project-layout { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.65rem; align-items:center; }
+  .home-project-layout .project-controls { flex-direction:column-reverse; margin:0; }
+  .home-project-layout .project-controls button { border-color:transparent; font-size:1.5rem; }
+  .home-project-layout .project-controls button:hover { background:#ffffff8c; color:var(--wine); }
+  [data-page="home"] #request { position:relative; overflow:hidden; }
+  #request::before { content:""; position:absolute; inset:0; background:url("placeholder.svg") no-repeat right 10% center / min(42%,560px) auto; filter:brightness(0) invert(1); opacity:.24; pointer-events:none; }
+  [data-page="home"] #request .wrap {
+    position:relative;
+    max-width:1080px;
+    display:grid;
+    grid-template-columns:minmax(0,2fr) minmax(0,3fr);
+    align-items:start;
+    gap:clamp(1.5rem,4vw,4rem);
+  }
+  @media(max-width:660px) {
+    [data-page="home"] #request .wrap { grid-template-columns:minmax(0,1fr); gap:0; }
+  }
+  [data-page="home"] #request h2 { font-size:clamp(1.25rem,2.3vw,1.65rem); }
+  #request .form { max-width:570px; }
+  #request :is(input:not([type=checkbox]),textarea) { background:#f9f6f5; color:var(--ink); border-color:transparent; }
+  #request :is(input,textarea)::placeholder { color:#675c5c; }
+  @media(max-width:820px) {
+    header .wrap { gap:.4rem .7rem; }
+    header nav { gap:.5rem .75rem; }
+  }
+  @media(max-width:740px) and (min-width:661px) {
+    header .brand { font-size:1.25rem; }
+    header nav { font-size:.85rem; }
+  }
+  @media(max-width:660px) {
+    header .wrap { grid-template-columns:minmax(0,1fr) auto auto; }
+    header .brand { font-size:clamp(.96rem,4vw,1.35rem); }
+    .header-request { grid-column:2; grid-row:1; padding:.45rem .55rem; display:inline-flex; align-items:center; font-size:.75rem; }
+    .menu-toggle { grid-column:3; grid-row:1; }
+    .menu-toggle .menu-label { display:none; }
+    #about .split { grid-template-columns:minmax(0,1fr); }
+    [data-page="home"] .watermark { width:75%; right:-18%; opacity:.10; }
+    .home-project-layout { display:block; }
+    .home-project-layout .project-controls { flex-direction:row; margin-top:.25rem; }
+    #request::before { background-position:right -2rem bottom 2rem; background-size:70% auto; opacity:.12; }
+  }
+  @media(max-width:360px) {
+    header .wrap { column-gap:.35rem; }
+    header .brand { font-size:.83rem; }
+    .header-request { font-size:.7rem; padding-inline:.45rem; }
+  }
+  :root { --gold:#edbe70; --footer-text:#d5caca; --footer-muted:#b4a08a; }
+  .gold-star, #request .eyebrow { color:var(--gold); }
+  .section-title-link { text-decoration:underline; text-decoration-color:#731f2470; text-decoration-thickness:2px; text-underline-offset:.16em; }
+  .section-title-link:is(:hover,:focus-visible) { text-decoration-color:var(--wine); }
+  #services-overview h2 a { text-decoration:none; }
+  .news-page h2 { font-size:clamp(1.2rem,2.5vw,1.55rem); }
+  .news-page a { text-underline-offset:.18em; }
+  .news-page .service-detail p { margin-bottom:0; }
+  .gold-star { margin-inline-end:.35em; }
+  .services-intro { margin-inline:auto; }
+  .home-completed { border-top:1px solid #5c4845; }
+  .all-projects { display:flex; justify-content:flex-end; margin-top:1rem; }
+  .project { background:#300303; }
+  .project-year { background:var(--gold); }
+  .project small { color:var(--gold); }
+  .portfolio-projects .project img { object-fit:cover; }
+  .home-project-layout .project-controls button { border-color:#731f2470; border-radius:50%; }
+  header nav a[aria-current] { text-decoration-color:var(--gold); text-decoration-thickness:2px; }
+  .menu-toggle[aria-expanded] { border-radius:50%; width:44px; justify-content:center; }
+  .service-list { display:grid; gap:.8rem; margin-block:1.6rem; }
+  .service-list .service-detail { padding:0; scroll-margin-top:5.5rem; }
+  .service-detail summary {
+    position:relative; display:block; cursor:pointer; list-style:none;
+    border-radius:inherit; padding:clamp(1rem,2.4vw,1.5rem) 4.4rem clamp(1rem,2.4vw,1.5rem) clamp(1rem,3vw,2rem);
+  }
+  .service-detail summary::-webkit-details-marker { display:none; }
+  .service-detail summary::before {
+    content:""; position:absolute; inset-inline-end:1.15rem; top:50%; transform:translateY(-50%);
+    width:2.25rem; height:2.25rem; border:1px solid var(--wine); border-radius:50%;
+  }
+  .service-detail summary::after {
+    content:""; position:absolute; inset-inline-end:2rem; top:50%; width:.55rem; height:.55rem;
+    border-inline-end:2px solid var(--wine); border-bottom:2px solid var(--wine);
+    transform:translateY(-65%) rotate(45deg);
+  }
+  .service-detail[open] summary::after { transform:translateY(-30%) rotate(225deg); }
+  .service-detail summary h2 { font:700 clamp(1.1rem,2.3vw,1.65rem)/1.25 "Open Sans",sans-serif; }
+  .service-detail summary span { display:block; color:#655c5e; font-size:.9rem; margin-top:.35rem; }
+  .service-description { border-top:1px solid #ece4e1; padding:1rem clamp(1rem,3vw,2rem) 1.5rem; }
+  .service-description :is(p,ul) { margin-block:.35rem 0; }
+  .service-description li+li { margin-top:.9rem; }
+  .services-note { max-width:none; color:#564a48; }
+  .services-cta {
+    display:flex; flex-wrap:wrap; justify-content:space-between; gap:.75rem 1rem; align-items:center;
+    background:#eee4e1; border-radius:8px; padding:1rem 1.25rem; margin-top:1rem;
+  }
+  .services-cta p { margin:0; }
+  [data-page="home"] #request .wrap { max-width:680px; grid-template-columns:minmax(0,1fr); gap:0; }
+  #request .form { max-width:none; }
+  #request .button { background:var(--gold); color:#300602; }
+  #request .button:not(:disabled):hover { background:#f8d69b; }
+  #request .consent-check { align-items:flex-start; }
+  #request .consent-check input {
+    appearance:none; display:grid; place-items:center; width:1rem; height:1rem; padding:0;
+    margin:.2em 0 0; border:1px solid var(--gold); border-radius:.2rem; background:#300602;
+  }
+  #request .consent-check input:checked::before { content:"✓"; color:var(--gold); font:700 .85rem/1 sans-serif; }
+  footer { background:#300602; color:var(--footer-text); }
+  footer :is(small,.footer-heading) { color:var(--footer-muted); }
+  footer .footer-layout { grid-template-columns:1.45fr 1fr 1fr 1fr; padding-block:2rem 1rem; }
+  .footer-company p { color:inherit; }
+  .footer-brand img { filter:brightness(0) saturate(100%) invert(90%) sepia(6%) saturate(219%) hue-rotate(314deg) brightness(91%); }
+  .footer-brand,.footer-heading { min-height:2rem; }
+  .footer-heading { display:flex; align-items:center; margin:0; text-transform:uppercase; letter-spacing:.14em; font-size:.73rem; font-weight:700; }
+  .footer-bottom {
+    display:flex; flex-wrap:wrap; justify-content:space-between; gap:.4rem 1.25rem;
+    border-top:1px solid #b4a08a70; padding-block:.9rem 1.25rem;
+  }
+  .case-page { padding-block:clamp(30px,5vw,72px) 2.5rem; background:#f4f1ed; }
+  .case-page .case-back { display:inline-block; margin-bottom:1.15rem; }
+  .case-page h1 { font-weight:700; font-size:clamp(2.15rem,4.5vw,3.8rem); }
+  .case-page .wrap p.case-intro { max-width:67ch; color:#4d4443; margin:1.25rem 0 1.8rem; font-size:clamp(1rem,1.6vw,1.15rem); }
+  .case-cover { display:block; }
+  .case-cover img { width:100%; height:auto; aspect-ratio:3/1; object-fit:cover; }
+  [data-page="central-market"] .case-cover img,
+  .project[href="#central-market"] img { object-position:center 16%; }
+  [data-page="prince-chef"] .case-cover img,
+  .project[href="#prince-chef"] img { object-position:center 26%; }
+  [data-page="prityazhenie"] .case-cover img { aspect-ratio:5/3; object-position:center 40%; }
+  [data-page="nasledniki"] .case-cover img { aspect-ratio:1600/782; }
+  .case-cover-portrait .case-cover img { aspect-ratio:auto; max-width:32rem; max-height:none; }
+  .case-body { margin-block-start:clamp(24px,4vw,40px); }
+  .case-row, .case-photos, .case-note { border-top:1px solid #ded7d1; padding-block:clamp(18px,3vw,28px); }
+  .case-row { display:grid; grid-template-columns:minmax(130px,23%) minmax(0,1fr); }
+  .case-aside { padding-inline-end:1.1rem; border-inline-end:1px solid #ded7d1; }
+  .case-number { display:block; margin:0 0 .65rem; font:italic 700 2.25rem/1 Georgia,serif; color:var(--wine); }
+  .case-page h2 { font:400 clamp(1.35rem,2.1vw,1.6rem)/1.15 Georgia,serif; letter-spacing:normal; color:#4b282c; }
+  .case-aside dl { margin:1.1rem 0 0; font-size:.88rem; }
+  .case-aside dt { margin-top:.65rem; font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:#665c58; }
+  .case-aside dd { margin:0; font-family:Georgia,serif; }
+  .case-copy { padding-inline:clamp(1.2rem,5vw,3.75rem); }
+  .case-copy p { margin:0 0 1rem; }
+  .case-copy > :last-child { margin-bottom:0; }
+  .case-copy ul,.case-copy ol { padding-inline-start:1.3rem; }
+  .case-lead, .case-copy blockquote { font:400 clamp(1.2rem,2vw,1.55rem)/1.4 Georgia,serif; color:#4b282c; }
+  .case-copy blockquote { margin:1.45rem 0; padding-inline-start:1rem; border-inline-start:3px solid var(--wine); font-style:italic; }
+  .case-copy h3 { font:400 clamp(1.4rem,2.3vw,1.8rem)/1.2 Georgia,serif; margin-bottom:.7rem; color:#4b282c; }
+  .case-photo-label { color:#665c58; text-transform:uppercase; letter-spacing:.07em; margin:.6rem 0 1rem; }
+  .case-photos .mgu-gallery { grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(.7rem,1.8vw,1.35rem); }
+  .case-photos figure { position:relative; }
+  .case-photos figcaption {
+    position:absolute; inset:auto 0 0; color:white; margin:0; padding:1.4rem .65rem .5rem;
+    background:linear-gradient(transparent,#181110ed); font-size:.875rem; font-weight:700; pointer-events:none;
+  }
+  .project-case-cover,.market-award-image { margin:0; }
+  .project-case-cover { position:relative; }
+  .project-case-cover figcaption {
+    position:absolute; inset:auto .75rem .75rem; width:fit-content;
+    padding:.35rem .55rem; background:#f4f1ed; color:#4d4443; font-size:.73rem; pointer-events:none;
+  }
+  .case-photos .mgu-gallery { margin-block:1rem 1.4rem; }
+  .case-photos .mgu-gallery img { height:auto; }
+  .case-photos .kolpino-gallery img,.case-photos .prityazhenie-site-photos img { aspect-ratio:4/3; }
+  .case-photos h3 { margin-top:1.1rem; font-size:1.2rem; }
+  .market-award { margin-top:2rem; }
+  .market-award p { margin-block:.7rem 1rem; }
+  .market-award img { width:min(100%,500px); height:auto; }
+  .project-related a { text-underline-offset:.15em; }
+  .project-related li+li { margin-top:.5rem; }
+  .case-note { margin:0; font:italic .92rem/1.5 Georgia,serif; color:#564a48; }
+  @media(max-width:980px) {
+    footer .footer-layout { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .footer-company { grid-column:auto; }
+  }
+  @media(max-width:660px) {
+    .case-cover img { aspect-ratio:16/9; }
+    .project-case-cover figcaption { position:static; padding:.35rem 0 0; }
+    .case-row { grid-template-columns:minmax(0,1fr); gap:1.25rem; }
+    .case-aside { border:0; padding:0; }
+    .case-copy { padding:0; }
+    .case-photos .mgu-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .all-projects { justify-content:flex-start; }
+  }
+  @media(max-width:470px) {
+    footer .footer-layout, .case-photos .mgu-gallery { grid-template-columns:minmax(0,1fr); }
+  }
+
+  .feed-tools { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:28px 0 14px }
+  .feed-tools select { padding:10px; border:1px solid #d8cfca; border-radius:7px; background:white; font:inherit; color:inherit; max-width:100% }
+  #feed-count { margin-right:auto; color:#655c5e }
+  #feed { border-bottom:1px solid #d8cfca; margin-bottom:32px }
+  #feed details { border-top:1px solid #d8cfca; overflow-wrap:anywhere }
+  #feed summary { display:grid; grid-template-columns:175px minmax(0,1fr) 36px; gap:20px; padding:24px 0; cursor:pointer; list-style:none }
+  #feed summary::-webkit-details-marker { display:none }
+  #feed summary::after { align-self:start; content:"↗"; border:1px solid #d8cfca; border-radius:50%; width:34px; line-height:34px; text-align:center; color:var(--wine) }
+  #feed details[open] summary::after { content:"↑"; background:var(--wine); color:white }
+  #feed summary:hover strong { color:var(--wine) }
+  #feed strong { display:block; font:700 clamp(1.25rem,2.4vw,1.65rem)/1.2 "Playfair Display",serif; margin-bottom:8px }
+  #feed time { display:block; font-weight:bold; margin-bottom:8px }
+  #feed b { display:inline-block; background:var(--soft-white); color:var(--wine); padding:4px 8px; border-radius:5px; font-size:.72rem; text-transform:uppercase }
+  .feed-body { margin:0 0 28px 195px; max-width:70ch; white-space:pre-wrap; line-height:1.75 }
+  .return-projects { margin-top:36px }
+  @media(max-width:700px){
+    #feed summary { grid-template-columns:minmax(0,1fr) 36px; gap:12px }
+    #feed small { grid-column:1/-1 }
+    #feed time { display:inline; margin-right:10px }
+    .feed-body { margin-left:0 }
+    #feed-count { width:100% }
+    .feed-tools select { width:100% }
+  }
+</style></head><body data-requests-status="paused">
+<header><div class="wrap"><a class="brand" href="#home">Дельта<b>Строй</b>Проект</a><button class="menu-toggle" type="button" aria-label="Меню" aria-controls="main-menu"><span aria-hidden="true">☰</span><span class="menu-label">Меню</span></button><nav id="main-menu" aria-label="Основное меню"><a href="#about">О компании</a><a href="#home-services">Услуги</a><a href="#home-projects">Портфолио</a><a href="#contacts">Контакты</a></nav><a class="button header-request" href="#request">Оставить заявку</a></div></header>
+<main id="main">
+<div data-page="home">
+<section class="hero"><div class="wrap"><img class="watermark" src="placeholder.svg" alt=""><div class="content">
+  <p class="eyebrow"><span class="gold-star" aria-hidden="true">★</span> Надёжный партнёр в проектировании и строительстве</p>
+  <h1>Качественно, точно в срок и выгодно для клиента</h1>
+  <p>Мы создаём строительные проекты, которые не просто соответствуют требованиям, а превосходят ожидания. Инновационные решения, высокое качество исполнения, точный контроль сроков и бюджета — с нами вы получаете качественный результат и уверенность на каждом этапе строительства.</p>
+  <a class="button" href="#request">Оставить заявку →</a>
+  <div class="hero-stats">
+    <div><strong>500+</strong><span>Реализованных проектов</span></div>
+    <div><strong>100%</strong><span>Довольных клиентов</span></div>
+    <div><strong>20+</strong><span>Лет опыта</span></div>
+  </div>
+</div></div></section>
+<section class="section band" id="about"><div class="wrap split"><img src="placeholder.svg" alt="Инженерная документация и инструменты"><div>
+  <h2>О компании</h2>
+  <p><strong>ООО «ДельтаСтройПроект»</strong> — профессиональные решения в сфере проектирования и строительства.<br>
+  Мы объединяем опыт высококвалифицированных инженеров и свежие идеи молодых специалистов, создавая проекты, которые точно соответствуют вашим ожиданиям.<br>
+  Предоставляем полный спектр услуг: от разработки проектной документации до реализации строительных объектов «под ключ».<br>
+  Соблюдение сроков, оптимизация процессов и внимательное отношение к каждому клиенту позволяют нам выполнять работу качественно и выгодно.<br>
+  С нами ваш проект становится реальностью — <strong>быстро, надёжно, эффективно.</strong></p>
+</div></div></section>
+<section class="section" id="services-overview"><div class="wrap">
+  <h2><a href="#services">Наши услуги</a></h2>
+  <p class="services-intro">Комплексные решения для проектирования, строительства и эксплуатации объектов</p>
+  <div class="grid home-services">
+    <article class="service-detail">
+      <h3>Проектирование</h3>
+      <ul>
+        <li>Отопление, вентиляция, водоснабжение и канализация</li>
+        <li>Фундаменты, каркасы и перекрытия</li>
+        <li>Электротехнические системы и автоматизация зданий</li>
+        <li>Проектная документация для согласования в госорганах</li>
+      </ul>
+    </article>
+    <article class="service-detail">
+      <h3>Управление проектами</h3>
+      <ul>
+        <li>Генеральный подряд и управление строительством</li>
+        <li>Сметное планирование и оптимизация расходов</li>
+        <li>Техническая и исполнительная документация</li>
+        <li>Контроль качества и сроков выполнения работ</li>
+      </ul>
+    </article>
+    <article class="service-detail">
+      <h3>Консультации и экспертное сопровождение</h3>
+      <ul>
+        <li>Консультации по строительным нормам и требованиям</li>
+        <li>Оценка проектных решений и состояния объектов</li>
+        <li>Подбор технологий и материалов с учётом бюджета</li>
+        <li>Авторский надзор за реализацией проекта</li>
+      </ul>
+    </article>
+    <article class="service-detail">
+      <h3>Сопутствующие услуги</h3>
+      <ul>
+        <li>Техническое обследование зданий и сооружений</li>
+        <li>Оценка энергоэффективности объектов</li>
+        <li>Рекомендации по снижению эксплуатационных расходов</li>
+        <li>Согласование строительства и реконструкции</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+<section class="section light home-completed" id="portfolio-overview"><div class="wrap">
+  <h2><a class="section-title-link" href="#projects">Реализованные проекты</a></h2>
+  <p>Наши проекты — результат профессионального подхода и внимания к деталям.
+  Мы уверены, что опыт, накопленный за годы работы, поможет и вашему проекту стать успешным.</p>
+  <div class="home-project-layout">
+    <div class="home-projects" id="completed-projects" role="region" aria-label="Карточки реализованных проектов" tabindex="0" data-featured-projects>
+    </div>
+    <div class="project-controls" hidden>
+      <button class="button outline" type="button" aria-label="Предыдущий проект" aria-controls="completed-projects">←</button>
+      <button class="button outline" type="button" aria-label="Следующий проект" aria-controls="completed-projects">→</button>
+    </div>
+  </div>
+  <div class="all-projects"><a class="button" href="#projects">Все проекты →</a></div>
+</div></section>
+<section class="section band" id="request"><div class="wrap"><div><p class="eyebrow request-eyebrow"><span aria-hidden="true">★</span> Начнём реализацию вашего проекта</p><h2>Готовы воплотить свою идею в жизнь? Свяжитесь с нами уже сегодня и получите бесплатную консультацию</h2></div><form class="form" id="form"><strong>Демонстрационная версия. Приём заявок отключён.</strong><input type="hidden" name="consentVersion" value="2026-11-28"><label>Как к Вам обращаться?<input placeholder="Имя Фамилия" name="name" autocomplete="name" maxlength="200" required></label><div class="fields"><label>Номер<input placeholder="+7 999 999 99 99" name="phone" type="tel" autocomplete="tel" maxlength="60"></label><label>Электронная почта<input placeholder="for@example.com" name="email" type="email" autocomplete="email" maxlength="254"></label></div><p class="muted">Достаточно указать телефон или почту.</p><label>О проекте<textarea placeholder="Опишите ваш проект, и мы подберём оптимальное решение…" name="task" maxlength="3000" required></textarea></label><label class="file-drop"><span>ТЗ или исходные документы</span><strong>Перетащите или выберите файлы</strong><input name="files" type="file" multiple accept=".pdf,.dwg,.doc,.docx,.xls,.xlsx,.zip"></label><label class="consent-check"><input type="checkbox" name="consent" value="yes" required><span>Даю <a href="#privacy" target="_blank" rel="noopener">согласие на обработку персональных данных</a> для рассмотрения заявки.</span></label><div hidden><input type="text" name="company_website" tabindex="-1" autocomplete="off"></div><button class="button" type="submit">Отправить →</button><p id="status" role="status" aria-atomic="true"></p></form></div></section>
+</div>
+<section class="section inner-page news-page" data-page="news" hidden><div class="wrap">
+  <p class="eyebrow">Материалы компании</p>
+  <h1>Новости и статьи</h1>
+  <p>Рассказываем о наших проектах, инженерных решениях и работе на объектах.</p>
+  <div class="feed-tools">
+    <span id="feed-count" role="status"></span>
+    <select id="feed-order" aria-label="Сортировка по дате"><option value="new">Сначала новые</option><option value="old">Сначала старые</option></select>
+    <select id="feed-topic" aria-label="Фильтр по теме"><option value="">Все публикации</option><option>Новости</option><option>Статьи</option></select>
+  </div>
+  <div id="feed">
+<!-- publications -->
+<details data-topic="Новости"><summary><small><time datetime="2026-12-18">2026-12-18</time><b>Новости</b></small><span><strong>Завершён капремонт школы № 40 в Перми</strong>Проектные решения реализованы в полном объёме. По итогам работ администрация школы направила команде благодарственное письмо.</span></summary><div class="feed-body">Команда подготовила рабочую документацию для капитального ремонта. В портфолио собраны фотографии школы и благодарственное письмо администрации.
+<a href="#perm-school-40">Смотреть проект →</a></div></details><details data-topic="Инженерный разбор"><summary><small><time datetime="2026-11-26">2026-11-26</time><b>Инженерный разбор</b></small><span><strong>Инженерные системы арт-квартала «Притяжение»</strong>Для переговорной зоны на четвёртом этаже разработали инженерные решения и увязали их с архитектурой и дизайн-проектом.</span></summary><div class="feed-body">В переговорной расположение инженерных коммуникаций зависело от планировки и отделки. В карточке проекта можно посмотреть, как выглядит помещение после завершения работ.
+<a href="#prityazhenie">Смотреть проект →</a></div></details>
+<!-- end publications -->
+  </div>
+  <p><a href="#contacts">Блог в Telegram →</a></p>
+</div></section>
+<section class="section inner-page" data-page="services" hidden>
+  <div class="wrap">
+    <p class="page-kicker">Проектирование и сопровождение</p><h1>Услуги</h1>
+    <p>Проектируем, организуем и сопровождаем строительные проекты. Выберите направление, чтобы посмотреть состав работ и технические задачи, которые мы решаем.</p>
+    <div class="service-list">
+      <details class="service-detail" id="service-1">
+        <summary><h2>Проектирование</h2><span>Инженерные системы, конструкции и проектная документация</span></summary>
+        <div class="service-description">
+          <p>Разрабатываем проектные решения с учётом назначения объекта, исходных данных, технических условий и требований заказчика. Состав и детализация документации зависят от задач проекта.</p>
+          <ul>
+            <li><strong>Системы отопления, вентиляции, водоснабжения и канализации</strong><p>Подбираем и проектируем инженерные системы с учётом параметров здания, расчётных нагрузок, условий эксплуатации и доступных инженерных сетей.</p></li>
+            <li><strong>Конструктивные решения</strong><p>Разрабатываем решения для фундаментов, несущих каркасов и перекрытий на основании исходных данных и принятых архитектурных и технологических решений.</p></li>
+            <li><strong>Электротехнические системы и автоматизация</strong><p>Проектируем электроснабжение и системы автоматизации инженерного оборудования, определяя состав систем и принципы их взаимодействия.</p></li>
+            <li><strong>Проектная документация для согласования</strong><p>Формируем комплект документации в соответствии с задачами проекта и сопровождаем его подготовку к рассмотрению в государственных органах.</p></li>
+          </ul>
+        </div>
+      </details>
+      <details class="service-detail" id="service-2">
+        <summary><h2>Управление проектами</h2><span>Организация строительных работ, документации, бюджета и сроков</span></summary>
+        <div class="service-description">
+          <p>Координируем строительные работы, документацию, бюджет и сроки. Помогаем связать проектные решения с ходом работ на объекте и контролировать выполнение согласованного плана.</p>
+          <ul>
+            <li><strong>Генеральный подряд и управление строительством</strong><p>Организуем взаимодействие участников проекта, координируем строительные работы и контролируем их выполнение в рамках утверждённых решений.</p></li>
+            <li><strong>Сметное планирование и оптимизация расходов</strong><p>Составляем и анализируем сметные расчёты, сопоставляем планируемые затраты с объёмами работ и помогаем выявлять возможности для рационального использования бюджета.</p></li>
+            <li><strong>Техническая и исполнительная документация</strong><p>Подготавливаем и систематизируем документы, необходимые для организации, учёта и подтверждения выполненных строительных работ.</p></li>
+            <li><strong>Контроль качества и сроков</strong><p>Отслеживаем соответствие работ проектной и технической документации, фиксируем ход выполнения и выявляем отклонения от согласованного графика.</p></li>
+          </ul>
+        </div>
+      </details>
+      <details class="service-detail" id="service-3">
+        <summary><h2>Консультации и экспертное сопровождение</h2><span>Оценка решений, технические консультации и авторский надзор</span></summary>
+        <div class="service-description">
+          <p>Помогаем оценить проектные и технические решения, разобраться в требованиях и выбрать подходы к реализации проекта с учётом его условий и ограничений.</p>
+          <ul>
+            <li><strong>Консультации по строительным нормам и требованиям</strong><p>Разъясняем применимые требования к проектированию и строительству в рамках поставленной задачи.</p></li>
+            <li><strong>Оценка проектных решений и состояния объектов</strong><p>Анализируем представленные проектные материалы или техническое состояние объекта, отмечаем выявленные особенности и формулируем выводы в пределах проведённой оценки.</p></li>
+            <li><strong>Подбор технологий и материалов</strong><p>Сравниваем возможные решения по техническим характеристикам, условиям применения, бюджету и требованиям заказчика.</p></li>
+            <li><strong>Авторский надзор</strong><p>Проверяем соответствие выполняемых работ принятым проектным решениям, рассматриваем возникающие вопросы и при необходимости готовим рекомендации по их разрешению.</p></li>
+          </ul>
+        </div>
+      </details>
+      <details class="service-detail" id="service-4">
+        <summary><h2>Сопутствующие услуги</h2><span>Обследование, энергоэффективность и согласование строительства</span></summary>
+        <div class="service-description">
+          <p>Выполняем технические обследования, оцениваем энергоэффективность и сопровождаем вопросы согласования строительства и реконструкции.</p>
+          <ul>
+            <li><strong>Техническое обследование зданий и сооружений</strong><p>Проводим осмотр конструкций и элементов объекта, фиксируем их состояние и выявляем признаки повреждений или дефектов. Результаты обследования оформляем в виде технических материалов и рекомендаций в согласованном составе.</p></li>
+            <li><strong>Оценка энергоэффективности объектов</strong><p>Анализируем характеристики здания и инженерных систем, которые влияют на потребление энергии и тепла, и определяем возможные направления улучшения.</p></li>
+            <li><strong>Рекомендации по снижению эксплуатационных расходов</strong><p>По результатам анализа предлагаем меры, направленные на сокращение затрат на энергоресурсы и обслуживание инженерных систем.</p></li>
+            <li><strong>Согласование строительства и реконструкции</strong><p>Консультируем по составу разрешительной документации и сопровождаем подготовку материалов для прохождения необходимых согласований.</p></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+    <p class="services-note"><em>Состав работ, перечень результатов и порядок взаимодействия определяются для каждого проекта отдельно.</em></p>
+    <div class="services-cta">
+      <p>Пришлите техническое задание или кратко опишите задачу. Обсудим состав работ, сроки и исходные данные.</p>
+      <a class="button" href="#request">Обсудить проект</a>
+    </div>
+  </div>
+</section>
+<section class="section portfolio-page inner-page" data-page="projects" hidden>
+  <div class="wrap"><a class="case-back" href="#home">← На главную</a><h1>Портфолио</h1>
+    <p>Инженерное проектирование для объектов различного назначения.</p>
+    <div class="grid portfolio-projects" data-featured-projects>
+      <a class="project" href="#central-market">
+        <img src="placeholder.svg" alt="Проектная визуализация Магнитогорского центрального рынка" loading="lazy">
+        <time class="project-year" datetime="2023">2023</time>
+        <div><small>Реновация</small><h3>Магнитогорский центральный рынок</h3><p>г. Магнитогорск</p></div>
+      </a>
+      <a class="project" href="#riga-mall">
+        <img src="placeholder.svg" alt="Визуализация ТРК «РИГАМОЛЛ» и прилегающей территории" loading="lazy">
+        <time class="project-year" datetime="2025">2025</time>
+        <div><small>Противодымная вентиляция</small><h3>Наземный паркинг ТРК «РИГАМОЛЛ»</h3><p>Московская область</p></div>
+      </a>
+      <a class="project" href="#nasledniki">
+        <img src="placeholder.svg" alt="Вход в город профессий «Наследники»" loading="lazy">
+        <time class="project-year" datetime="2019">2019</time>
+        <div><small>Инженерные системы</small><h3>Город профессий «Наследники»</h3><p>Московская область, ТРК «РИГАМОЛЛ»</p></div>
+      </a>
+      <a class="project" href="#kolpino-libraries">
+        <img src="placeholder.svg" alt="Лекторий библиотеки на улице Веры Слуцкой, 50" loading="lazy">
+        <time class="project-year" datetime="2026">2026</time>
+        <div><small>Проектная документация</small><h3>Библиотеки Колпинского района</h3><p>Санкт-Петербург</p></div>
+      </a>
+      <a class="project" href="#omut">
+        <img src="placeholder.svg" alt="Визуализация зала кафе-кальянной «Омут»" loading="lazy">
+        <time class="project-year" datetime="2026">2026</time>
+        <div><small>Вентиляция</small><h3>Кафе-кальянная «Омут»</h3><p>г. Магнитогорск</p></div>
+      </a>
+      <a class="project" href="#khinkali-wine">
+        <img src="placeholder.svg" alt="Визуализация гостевого зала ресторана" loading="lazy">
+        <div><small>Архитектурные и инженерные решения</small><h3>Ресторан «Хинкали &amp; Вино»</h3><p>г. Магнитогорск</p></div>
+      </a>
+      <a class="project" href="#ice-team">
+        <img src="placeholder.svg" alt="Входная зона активити-парка «Город спорта ICE TEAM»" loading="lazy">
+        <time class="project-year" datetime="2019">2019</time>
+        <div><small>Инженерные системы</small><h3>Активити-парк «Город спорта ICE TEAM»</h3><p>Московская область</p></div>
+      </a>
+      <a class="project" href="#prince-chef">
+        <img src="placeholder.svg" alt="Интерьер студии с надписью «Принц и Повар»" loading="lazy">
+        <time class="project-year" datetime="2018">2018</time>
+        <div><small>Инженерные системы</small><h3>Кулинарная студия «Принц и Повар»</h3><p>Московская область</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+<article class="section portfolio-page case-page" data-page="sample" data-gallery-title="Фотографии комплекса МГУ" hidden>
+  <div class="wrap">
+    <a class="case-back" href="#projects">К портфолио</a>
+    <p class="eyebrow">Москва · 2018 · Объект культурного наследия</p>
+    <h1>Противодымная вентиляция комплекса зданий МГУ</h1>
+    <p class="case-intro">Проектирование приточной противодымной вентиляции для действующего высотного комплекса — объекта культурного наследия федерального значения.</p>
+    <a class="gallery-cover case-cover" href="placeholder.svg"><img src="placeholder.svg" width="2077" height="698" alt="Главное здание МГУ, Москва" loading="lazy"></a>
+    <div class="case-body">
+      <section class="case-row" aria-labelledby="case-object">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">01</span>
+          <h2 id="case-object">Об объекте</h2>
+          <dl><dt>Объект</dt><dd>Комплекс зданий МГУ</dd><dt>Построен</dt><dd>1949–1953</dd><dt>Статус</dt><dd>Федеральный ОКН</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Главное здание МГУ — высотный многофункциональный комплекс со сложной планировочной структурой и развитой вертикальной логистикой.</p>
+          <p>Зональная система лифтового обслуживания, существующие конструкции и инженерные коммуникации определяли условия проектирования. Работы выполнялись в эксплуатируемых зданиях, входящих в состав объекта культурного наследия федерального значения.</p>
+          <p>Проектные решения требовалось увязать с фактическим состоянием объекта и ограничениями на вмешательство в его историческую архитектуру.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="case-work">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">02</span>
+          <h2 id="case-work">Работа «ДельтаСП»</h2>
+          <dl><dt>Раздел</dt><dd>Противодымная вентиляция</dd><dt>Защищаемые зоны</dt><dd>Шахты, лестницы, тамбуры</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">«ДельтаСП» выполнила проектирование приточной противодымной вентиляции лифтовых шахт, лестничных клеток и тамбуров-шлюзов цокольного этажа.</p>
+          <p>Специалисты компании обследовали существующие помещения и конструкции без остановки эксплуатации, проанализировали исходную документацию и сопоставили её с фактическим состоянием объекта.</p>
+          <blockquote>Основная работа велась на стыке инженерных требований, существующих конструкций и режима эксплуатации здания.</blockquote>
+          <h3>Инженерная координация</h3>
+          <p>В проекте проработаны трассировка воздуховодов и размещение оборудования в ограниченных пространствах, увязка новых решений с действующими коммуникациями и особенности лифтовых шахт.</p>
+          <p>Отдельное внимание уделялось устройству и усилению проёмов с учётом несущей способности конструкций и минимизации вмешательства в историческую ткань здания.</p>
+        </div>
+      </section>
+      <section class="case-photos" aria-labelledby="mgu-gallery">
+        <span class="case-number" aria-hidden="true">03</span>
+        <h2 id="mgu-gallery">Объект в деталях</h2>
+        <p class="case-photo-label">Фотографии комплекса</p>
+      <div class="mgu-gallery">
+        <figure>
+          <a href="placeholder.svg"><img src="placeholder.svg" alt="Общий вид кровли с вентиляционными выходами" loading="lazy"></a>
+          <figcaption>Общий вид кровли</figcaption>
+        </figure>
+        <figure>
+          <a href="placeholder.svg"><img src="placeholder.svg" alt="Башня комплекса МГУ со стороны кровли, вид под углом" loading="lazy"></a>
+          <figcaption>Башня со стороны кровли</figcaption>
+        </figure>
+        <figure>
+          <a href="placeholder.svg"><img src="placeholder.svg" alt="Фронтальный вид башни с кровли" loading="lazy"></a>
+          <figcaption>Фронтальный вид башни</figcaption>
+        </figure>
+        <figure>
+          <a href="placeholder.svg"><img src="placeholder.svg" alt="Торцевая стена надстройки и наружная лестница" loading="lazy"></a>
+          <figcaption>Торец надстройки</figcaption>
+        </figure>
+        <figure>
+          <a href="placeholder.svg"><img src="placeholder.svg" alt="Надстройка с лестницей и башня на заднем плане" loading="lazy"></a>
+          <figcaption>Надстройка и башня</figcaption>
+        </figure>
+        <figure>
+          <a href="placeholder.svg"><img src="placeholder.svg" alt="Угловой вид надстройки с лестницей и вентиляционным выходом" loading="lazy"></a>
+          <figcaption>Угловой вид надстройки</figcaption>
+        </figure>
+      </div>
+      </section>
+      <p class="case-note">Проектирование систем безопасности в историческом высотном здании требует точной координации инженерных и конструктивных решений.</p>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="church-site" data-gallery-title="Фотографии участка под строительство трапезной" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">В работе</p>
+    <h1>Участок под строительство трапезной</h1>
+    <p class="case-intro">Представители церкви обратились к нам, чтобы оценить возможности развития приобретённого участка. Здесь планируют построить трапезную и освоить дополнительную часть территории.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Общий вид участка и существующих конструкций" loading="lazy">
+      </a>
+      <figcaption>Общий вид участка и существующих конструкций</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="church-site-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="church-site-part-1">Что предстоит обследовать</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">На участке уже есть постройки и частично выполненный фундамент по проекту предыдущего собственника. Перед проектированием команде предстоит обследовать участок и оценить состояние существующих конструкций.</p>
+          <p>Результаты обследования помогут определить, что можно построить, где разместить трапезную и какие ограничения учесть при освоении территории.</p>
+        </div>
+      </section>
+      <section aria-labelledby="church-site-part-2" class="case-photos">
+        <span aria-hidden="true" class="case-number">02</span>
+        <h2 id="church-site-part-2">Объект в деталях</h2>
+        <h3>Фотографии участка</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Трещина в кладке наружной стены" loading="lazy">
+            </a>
+            <figcaption>Трещина в кладке наружной стены</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Помещение и конструкции кровли" loading="lazy">
+            </a>
+            <figcaption>Помещение и конструкции кровли</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Существующая кладка у основания здания" loading="lazy">
+            </a>
+            <figcaption>Существующая кладка у основания здания</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Внутренняя стена и примыкание кровли" loading="lazy">
+            </a>
+            <figcaption>Внутренняя стена и примыкание кровли</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="prityazhenie" data-gallery-title="Материалы проекта арт-квартала «Притяжение»" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · 2026</p>
+    <h1>Арт-квартал «Притяжение»</h1>
+    <p class="case-intro">Инженерные системы переговорной зоны на надстроенном 4-м этаже городского курорта «Притяжение». Общая площадь этажа — 536 м², из них 302 м² занимает переговорная зона и 234 м² — террасы.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" width="960" height="1280" alt="Готовый фасад арт-квартала «Притяжение» со стороны площади" loading="lazy">
+      </a>
+      <figcaption>Готовый фасад арт-квартала «Притяжение»</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="prityazhenie-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="prityazhenie-part-1">Что спроектировала «ДельтаСП»</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Команда разработала инженерные решения для комфортного микроклимата и увязала их с архитектурой и дизайн-проектом.</p>
+          <ul>
+            <li>Вентиляция и кондиционирование воздуха</li>
+            <li>Отопление</li>
+            <li>Водоснабжение и канализация</li>
+            <li>Подбор и размещение инженерного оборудования</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="prityazhenie-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="prityazhenie-part-2">Особенности проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Четвёртый этаж надстроили над существующим зданием. При проектировании учитывали высоту потолков до 4,1 м, наличие террас, нормативные требования и концепцию интерьеров.</p>
+        </div>
+      </section>
+      <section aria-labelledby="prityazhenie-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="prityazhenie-part-3">Микроклимат панорамного лифта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Для наружного панорамного лифта требовалось обеспечить комфортную температуру круглый год. Остеклённая кабина быстро нагревается на солнце и теряет тепло зимой, а в шахте и над кабиной мало места для оборудования и коммуникаций. При выборе решения учитывали требования безопасности, пожарной защиты и энергоэффективности.</p>
+          <h3>Какие варианты сравнили</h3>
+          <ul>
+            <li>
+              <strong>Приточно-вытяжная вентиляция с подогревом и охлаждением.</strong> Даёт контроль над воздухообменом и температурой, но требует больше места, усложняет монтаж и обслуживание на высоте.</li>
+            <li>
+              <strong>Электрообогрев и отдельный кондиционер.</strong> Быстро реагируют на изменение температуры, но конструкция шахты не позволяет разместить оборудование на кабине. Схема также требует отдельного питания и решения вопроса воздухообмена.</li>
+            <li>
+              <strong>Воздушное отопление, естественная вытяжка и канальный кондиционер.</strong> Позволяют использовать существующую приточную систему и разместить оборудование в смежном помещении. Для этой схемы важно настроить распределение воздуха.</li>
+          </ul>
+          <h3>Какое решение выбрали</h3>
+          <p>Приточная система подаёт подогретый воздух, а компактный вентилятор в верхней зоне шахты способствует его циркуляции. Решётки естественной вытяжки помогают отводить тёплый и влажный воздух. За охлаждение отвечает канальный кондиционер, работающий в режиме рециркуляции.</p>
+          <p>Комбинированная схема укладывается в ограничения по месту и бюджету. Она рассчитана на круглогодичную работу и помогает снизить риск запотевания остекления.</p>
+        </div>
+      </section>
+      <section aria-labelledby="prityazhenie-part-4" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">04</span>
+          <h2 id="prityazhenie-part-4">Ход работ и результат</h2>
+        </div>
+        <div class="case-copy">
+          <ol class="stack">
+            <li>Для надстраиваемого этажа площадью 536 м² разработали решения по вентиляции, кондиционированию, отоплению, водоснабжению и канализации.</li>
+            <li>Подобрали и разместили оборудование с учётом архитектуры, переговорной зоны и террас. Для наружного лифта сравнили варианты и выбрали комбинированную схему обогрева, вентиляции и охлаждения.</li>
+            <li>На фотографиях готового здания видны фасад арт-квартала и остеклённая шахта наружного лифта.</li>
+          </ol>
+        </div>
+      </section>
+      <section aria-labelledby="prityazhenie-part-5" class="case-photos">
+        <span aria-hidden="true" class="case-number">05</span>
+        <h2 id="prityazhenie-part-5">Объект в деталях</h2>
+        <h3>Фотографии готового объекта</h3>
+        <div class="mgu-gallery prityazhenie-site-photos">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Остеклённый объём наружного лифта у фасада" loading="lazy">
+            </a>
+            <figcaption>Наружный лифт у фасада</figcaption>
+          </figure>
+        </div>
+        <h3>Визуализации проекта</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" width="527" height="354" alt="Вечерняя визуализация фасада арт-квартала" loading="lazy">
+            </a>
+            <figcaption>Фасад в вечернем освещении</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" width="362" height="242" alt="Визуализация переговорной с большим столом" loading="lazy">
+            </a>
+            <figcaption>Переговорная на 4-м этаже</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" width="501" height="337" alt="Визуализация террасы с обеденным столом и озеленением" loading="lazy">
+            </a>
+            <figcaption>Терраса со столовой зоной</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" width="363" height="243" alt="Визуализация террасы с деревьями и посадками" loading="lazy">
+            </a>
+            <figcaption>Озеленение террасы</figcaption>
+          </figure>
+        </div>
+        <h3>Фотографии с площадки</h3>
+        <div class="mgu-gallery lift-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Общий вид здания на этапе работ" loading="lazy">
+            </a>
+            <figcaption>Общий вид здания на этапе работ</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Работы у фасада" loading="lazy">
+            </a>
+            <figcaption>Работы у фасада</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Наружная конструкция у фасада" loading="lazy">
+            </a>
+            <figcaption>Наружная конструкция у фасада</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Торец здания и металлокаркас" loading="lazy">
+            </a>
+            <figcaption>Торец здания и металлокаркас</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="spask" hidden data-gallery-title="Противодымная вентиляция учебного корпуса СПб ГБПОУ «СПАСК»">
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Санкт-Петербург, Адмиралтейский район · 2025</p>
+    <h1>Противодымная вентиляция учебного корпуса СПб ГБПОУ «СПАСК»</h1>
+    <p class="case-intro">Для Санкт-Петербургского архитектурно-строительного колледжа разработали рабочую и сметную документацию систем противодымной вентиляции. Работы велись в существующем учебном здании с учётом ранее смонтированных коммуникаций.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Фасад учебного корпуса со стороны двора" loading="lazy">
+      </a>
+      <figcaption>Фасад учебного корпуса со стороны двора</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="spask-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="spask-part-1">Что сделала «ДельтаСП»</h2>
+        </div>
+        <div class="case-copy">
+          <ul>
+            <li>Спроектировали системы противодымной вентиляции и разработали раздел ОВ.</li>
+            <li>В разделе ЭМ предусмотрели силовое электроснабжение и управление системами противодымной вентиляции.</li>
+            <li>Подобрали вентиляторы, клапаны и шкафы управления.</li>
+            <li>Подготовили сметную документацию и задания на сопряжение с пожарной сигнализацией.</li>
+            <li>Увязали инженерные решения с существующими конструкциями здания.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="spask-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="spask-part-2">Особенности проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Противодымная защита охватывает коридоры, лестничные клетки, тамбур-шлюзы и зоны безопасности. Для дымоудаления максимально использовали существующие шахты. Основное оборудование разместили на кровле с учётом нормативных расстояний. При проектировании учли огнестойкость воздуховодов и клапанов, прохождение трасс через перекрытия и требования к электроснабжению I категории.</p>
+        </div>
+      </section>
+      <section aria-labelledby="spask-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="spask-part-3">Результат</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Рабочую документацию разработали в полном объёме, решения согласовали с заказчиком. Проект реализован и сдан.</p>
+        </div>
+      </section>
+      <section aria-labelledby="spask-part-4" class="case-photos">
+        <span aria-hidden="true" class="case-number">04</span>
+        <h2 id="spask-part-4">Объект в деталях</h2>
+        <h3>Фотографии учебного корпуса</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Вид на учебный корпус из арки" loading="lazy">
+            </a>
+            <figcaption>Вид на учебный корпус из арки</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Учебный корпус и его окружение с высоты" loading="lazy">
+            </a>
+            <figcaption>Учебный корпус и его окружение с высоты</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Арочные окна в учебном корпусе" loading="lazy">
+            </a>
+            <figcaption>Арочные окна в учебном корпусе</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Внутренний двор колледжа из окна" loading="lazy">
+            </a>
+            <figcaption>Внутренний двор колледжа из окна</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="stalsistema" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · Рабочая документация выдана</p>
+    <h1>Техническое перевооружение здания центральной газозащитной станции</h1>
+    <p class="case-intro">Для ООО «СтальСистема» разработали и выдали рабочую документацию стадии «Р» по строительной части проекта. Объект расположен на территории ООО «ММК-Индустриальный парк».</p>
+    <div class="case-body">
+      <section aria-labelledby="stalsistema-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="stalsistema-part-1">Что сделала «ДельтаСП»</h2>
+        </div>
+        <div class="case-copy">
+          <ul>
+            <li>Спроектировали фундаменты для вновь устанавливаемого технологического оборудования.</li>
+            <li>Разработали конструктивные решения для двух автовъездов.</li>
+            <li>Подобрали монолитные железобетонные плитные фундаменты. Рассчитали толщину плит и основание по фактическим эксплуатационным нагрузкам.</li>
+            <li>Увязали проектные решения с существующими конструкциями газозащитной станции.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="stalsistema-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="stalsistema-part-2">Особенности проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Фундаменты запроектировали по уплотнённому щебёночному основанию. При разработке документации учитывали условия действующего промышленного объекта, существующие конструкции и требования промышленной эксплуатации.</p>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="central-market" data-gallery-title="Магнитогорский центральный рынок" hidden>
+  <div class="wrap">
+    <a class="case-back" href="#projects">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · 2023 · Реновация</p>
+    <h1>Реновация Магнитогорского центрального рынка</h1>
+    <p class="case-intro">Комплексное проектирование обновления старейшего рынка Магнитогорска от градостроительной документации до архитектурных, конструктивных и инженерных решений.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg"><img src="placeholder.svg" width="1900" height="1200" alt="Вечерний вид Центрального рынка с высоты" loading="lazy"></a>
+      <figcaption>Проектная визуализация · Магнитогорск</figcaption>
+    </figure>
+    <div class="case-body">
+      <section class="case-row" aria-labelledby="market-object">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">01</span>
+          <h2 id="market-object">Об объекте</h2>
+          <dl>
+            <dt>Объект</dt><dd>Магнитогорский центральный рынок</dd>
+            <dt>Местоположение</dt><dd>Магнитогорск</dd>
+            <dt>Открыт</dt><dd>В 1970-е годы</dd>
+          </dl>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Крытая торговая площадка Центрального рынка расположена под купольным покрытием из сборных железобетонных оболочек.</p>
+          <p>Эта технология позволяла перекрывать большие площади без внутренних несущих колонн. За прошедшие десятилетия облик здания менялся. Проект реновации сохраняет характерную архитектуру рынка и обновляет его как торговый комплекс.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="market-concept">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">02</span>
+          <h2 id="market-concept">Концепция реновации</h2>
+          <dl><dt>Приоритеты</dt><dd>Благоустройство, торговая среда и транспорт</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p>Оценили существующие объекты на территории рынка и разработали схему размещения торговых павильонов, парковок и инженерной инфраструктуры.</p>
+          <ul>
+            <li>Заменить разрозненные павильоны и киоски торговыми рядами в едином стиле, согласованном с архитектурой рынка.</li>
+            <li>Расширить парковки с южной и северной сторон с учётом транспортных связей и требований к торговым площадям.</li>
+            <li>Перенести трансформаторную подстанцию.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="market-docs">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">03</span>
+          <h2 id="market-docs">Состав документации</h2>
+        </div>
+        <div class="case-copy">
+          <p>«ДельтаСтройПроект» подготовила градостроительную и рабочую документацию для реновации рынка.</p>
+          <h3>Градостроительная документация</h3>
+          <p>Проект планировки территории (ППТ) и проект межевания территории (ПМТ).</p>
+          <h3>Рабочая документация</h3>
+          <p>Генеральный план (ГП), архитектурно-строительные и конструктивные решения (АС, КР), металлические конструкции (КМ), электроснабжение (ЭС), наружные сети водоснабжения и канализации (НВК), тепловые сети (ТС), внутреннее водоснабжение и канализация (ВК), вентиляция (ОВ) и технологические решения (ТХ).</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="market-design">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">04</span>
+          <h2 id="market-design">Этапы проектирования</h2>
+        </div>
+        <div class="case-copy">
+          <ol class="stack">
+            <li><strong>Планировка и межевание территории.</strong> Подготовили ППТ и ПМТ в границах проспекта Карла Маркса, улиц Татищева и Помяловского и переулка Кулибина.</li>
+            <li><strong>Генеральный план.</strong> Увязали размещение павильонов и парковок с транспортными связями и переносом подстанции.</li>
+            <li><strong>Цокольный этаж.</strong> Предусмотрели раздевалки, душевые и склады, а также тамбур с обособленным выходом наружу со стороны существующей лестничной клетки.</li>
+            <li><strong>Первый этаж.</strong> Разместили холодильную камеру, санузлы, торговые точки, оборудование и фуд-молл.</li>
+            <li><strong>Торговые павильоны.</strong> Разработали решения по разделам АС и КМ.</li>
+            <li><strong>Инженерные системы.</strong> Проработали электроснабжение, внутреннее и наружное освещение, водоснабжение, водоотведение, отопление и вентиляцию.</li>
+          </ol>
+        </div>
+      </section>
+      <section class="case-photos" aria-labelledby="market-photos">
+        <span class="case-number" aria-hidden="true">05</span>
+        <h2 id="market-photos">Объект в деталях</h2>
+        <p class="case-photo-label">Фотографии и проектные визуализации</p>
+        <div class="mgu-gallery">
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1800" height="918" alt="Главный фасад, дневной вид" loading="lazy"></a><figcaption>Главный фасад, дневной вид</figcaption></figure>
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1440" alt="Фасад рынка и павильоны в вечернем освещении" loading="lazy"></a><figcaption>Фасад рынка и павильоны в вечернем освещении</figcaption></figure>
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1440" alt="Торговые павильоны у рынка" loading="lazy"></a><figcaption>Торговые павильоны у рынка</figcaption></figure>
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1881" height="982" alt="Торговая галерея" loading="lazy"></a><figcaption>Торговая галерея</figcaption></figure>
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="500" height="280" alt="Визуализация рынка и прилегающей территории с высоты" loading="lazy"></a><figcaption>Визуализация рынка и прилегающей территории с высоты</figcaption></figure>
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1644" height="1162" alt="Фуд-молл внутри Центрального рынка" loading="lazy"></a><figcaption>Фуд-молл внутри Центрального рынка</figcaption></figure>
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1752" height="1026" alt="Архивный вид главного фасада Центрального рынка" loading="lazy"></a><figcaption>Архивный вид главного фасада Центрального рынка</figcaption></figure>
+        </div>
+        <div class="market-award">
+          <h3>Диплом «Торговля России 2023»</h3>
+          <p>Магнитогорский центральный рынок и его управляющая компания «Фаэтон» получили диплом победителя в номинации «Лучший розничный рынок».</p>
+          <figure class="market-award-image">
+            <a class="gallery-cover" href="placeholder.svg"><img src="placeholder.svg" width="1351" height="999" alt="Диплом конкурса «Торговля России 2023»" loading="lazy"></a>
+          </figure>
+        </div>
+      </section>
+      <p class="case-note">Реновация сохраняет архитектуру Центрального рынка и обновляет его планировку, торговую инфраструктуру и инженерное оснащение.</p>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="riga-mall" data-gallery-title="Объект в деталях: Противодымная вентиляция наземного паркинга ТРК «РИГАМОЛЛ»" hidden>
+  <div class="wrap">
+    <a class="case-back" href="#projects">К портфолио</a>
+    <p class="eyebrow">Московская область · 2025 · ТРК «РИГАМОЛЛ» · Капитальный ремонт</p>
+    <h1>Противодымная вентиляция наземного паркинга ТРК «РИГАМОЛЛ»</h1>
+    <p class="case-intro">Разработали рабочую документацию системы дымоудаления для наземного паркинга площадью около 6 000 м².</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg"><img src="placeholder.svg" width="900" height="500" alt="Визуализация ТРК «РИГАМОЛЛ» и прилегающей территории" loading="lazy"></a>
+      <figcaption>Визуализация ТРК «РИГАМОЛЛ» и прилегающей территории</figcaption>
+    </figure>
+    <div class="case-body">
+      <section class="case-row" aria-labelledby="riga-mall-01">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">01</span>
+          <h2 id="riga-mall-01">Об объекте</h2>
+          <dl><dt>Заказчик</dt><dd>АО «РИГА МОЛЛ»</dd><dt>Местоположение</dt><dd>Московская область, городской округ Красногорск, 23-й километр автодороги «Балтия», дом 2</dd><dt>Площадь проектирования</dt><dd>Около 6 000 м²</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Проектирование выполнялось в рамках капитального ремонта существующего паркинга.</p>
+          <p>Архитектурные и конструктивные ограничения здания влияли на размещение оборудования и прокладку воздуховодов.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="riga-mall-02">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">02</span>
+          <h2 id="riga-mall-02">Работа «ДельтаСП»</h2>
+          <dl><dt>Рабочая документация</dt><dd>Раздел ОВ · Противодымная вентиляция</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p>Разработали документацию системы дымоудаления. При пожаре система должна удалять продукты горения и обеспечивать условия для безопасной эвакуации.</p>
+          <p>Выполнили расчёты с учётом рекомендаций АВОК и ВНИИПО, подготовили комплект рабочей документации и спецификации оборудования.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="riga-mall-03">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">03</span>
+          <h2 id="riga-mall-03">Инженерные решения</h2>
+          
+        </div>
+        <div class="case-copy">
+          <p>Разместили оборудование и проложили трассы воздуховодов с учётом ограниченного пространства и существующих конструкций. Расчётные параметры системы согласовали с условиями объекта и нормативными требованиями.</p>
+          <p>Заказчику передали комплект рабочей документации для монтажа системы дымоудаления.</p>
+        </div>
+      </section>
+      <section class="case-photos" aria-labelledby="riga-mall-photos">
+        <span class="case-number" aria-hidden="true">04</span>
+        <h2 id="riga-mall-photos">Объект в деталях</h2>
+        <p class="case-photo-label">Фотографии объекта</p>
+        <div class="mgu-gallery">
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1076" alt="Фасад ТРК «РИГАМОЛЛ» и подъезд к паркингу" loading="lazy"></a><figcaption>Фасад ТРК «РИГАМОЛЛ» и подъезд к паркингу</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="550" height="413" alt="Наземная парковка у торгового комплекса" loading="lazy"></a><figcaption>Наземная парковка у торгового комплекса</figcaption></figure>
+        </div>
+      </section>
+      <p class="case-note">Систему дымоудаления спроектировали с учётом нормативных требований и ограничений существующего паркинга.</p>
+      <div class="project-related"><h2>Другие проекты в ТРК «РИГАМОЛЛ»</h2>
+        <ul>
+          <li><a href="#ice-team">Активити-парк «Город спорта ICE TEAM»</a></li>
+          <li><a href="#prince-chef">Кулинарная студия «Принц и Повар»</a></li>
+          <li><a href="#nasledniki">Город профессий «Наследники»</a>. Спроектировали отопление, вентиляцию, кондиционирование, водоснабжение и водоотведение с учётом назначения разных зон.</li>
+        </ul></div>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="ice-team" data-gallery-title="Объект в деталях: Инженерные системы активити-парка «Город спорта ICE TEAM»" hidden>
+  <div class="wrap">
+    <a class="case-back" href="#projects">К портфолио</a>
+    <p class="eyebrow">Московская область · 2019 · ТРК «РИГАМОЛЛ»</p>
+    <h1>Инженерные системы активити-парка «Город спорта ICE TEAM»</h1>
+    <p class="case-intro">Спроектировали инженерные системы для детского активити-парка площадью 1 120 м² в действующем торгово-развлекательном комплексе.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg"><img src="placeholder.svg" width="1920" height="977" alt="Входная зона активити-парка «Город спорта ICE TEAM»" loading="lazy"></a>
+      <figcaption>Входная зона активити-парка «Город спорта ICE TEAM»</figcaption>
+    </figure>
+    <div class="case-body">
+      <section class="case-row" aria-labelledby="ice-team-01">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">01</span>
+          <h2 id="ice-team-01">Об объекте</h2>
+          <dl><dt>Местоположение</dt><dd>Московская область, городской округ Красногорск, 23-й километр автодороги «Балтия», дом 2</dd><dt>Год</dt><dd>2019</dd><dt>Площадь</dt><dd>1 120 м²</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">«Город спорта ICE TEAM» — крытый активити-парк с игровыми и спортивными зонами для детей и семейного отдыха.</p>
+          <p>Здесь предусмотрены скалодром, батутная зона, верёвочная трасса, хоккейная площадка на аэроватрушках, бросковая зона, зал единоборств, VR-зона и площадка для детей до пяти лет. В парке также есть бар и две комнаты для праздников.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="ice-team-02">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">02</span>
+          <h2 id="ice-team-02">Работа «ДельтаСП»</h2>
+          <dl><dt>Рабочая документация</dt><dd>Разделы ОВ и ВК</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p>Разработали рабочую документацию по разделам ОВ и ВК. При проектировании учитывали назначение помещений, ожидаемую посещаемость и интенсивность эксплуатации отдельных зон.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="ice-team-03">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">03</span>
+          <h2 id="ice-team-03">Инженерные системы</h2>
+          
+        </div>
+        <div class="case-copy">
+          <h3>Отопление, вентиляция и кондиционирование</h3>
+          <p>Спроектировали системы с учётом назначения спортивных, игровых и вспомогательных помещений.</p>
+          <h3>Водоснабжение и водоотведение</h3>
+          <p>Разработали решения по системам водоснабжения и водоотведения и увязали их с существующей инфраструктурой комплекса.</p>
+        </div>
+      </section>
+      <section class="case-photos" aria-labelledby="ice-team-photos">
+        <span class="case-number" aria-hidden="true">04</span>
+        <h2 id="ice-team-photos">Объект в деталях</h2>
+        <p class="case-photo-label">Визуализации активити-парка</p>
+        <div class="mgu-gallery">
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="742" alt="Вход и зона ожидания" loading="lazy"></a><figcaption>Вход и зона ожидания</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1290" alt="Бросковые дорожки с табло" loading="lazy"></a><figcaption>Бросковые дорожки с табло</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1152" alt="Хоккейная площадка на аэроватрушках и верёвочная трасса" loading="lazy"></a><figcaption>Хоккейная площадка на аэроватрушках и верёвочная трасса</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1058" alt="Игровая площадка и скалодром" loading="lazy"></a><figcaption>Игровая площадка и скалодром</figcaption></figure>
+        </div>
+      </section>
+      <p class="case-note">Инженерные системы парка увязали с инфраструктурой действующего ТРК, планировкой и режимами эксплуатации помещений.</p>
+      <div class="project-related"><a href="#riga-mall">Другие проекты в ТРК «РИГАМОЛЛ»</a></div>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="prince-chef" data-gallery-title="Объект в деталях: Инженерные системы кулинарной студии «Принц и Повар»" hidden>
+  <div class="wrap">
+    <a class="case-back" href="#projects">К портфолио</a>
+    <p class="eyebrow">Московская область · 2018 · ТРК «РИГАМОЛЛ»</p>
+    <h1>Инженерные системы кулинарной студии «Принц и Повар»</h1>
+    <p class="case-intro">Разработали рабочую документацию систем отопления, вентиляции, кондиционирования, водоснабжения и водоотведения для студии в действующем торговом комплексе.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg"><img src="placeholder.svg" width="1426" height="1076" alt="Интерьер студии с надписью «Принц и Повар»" loading="lazy"></a>
+      <figcaption>Интерьер кулинарной студии «Принц и Повар»</figcaption>
+    </figure>
+    <div class="case-body">
+      <section class="case-row" aria-labelledby="prince-chef-01">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">01</span>
+          <h2 id="prince-chef-01">Об объекте</h2>
+          <dl><dt>Местоположение</dt><dd>Московская область, городской округ Красногорск, ТРК «РИГАМОЛЛ»</dd><dt>Год</dt><dd>2018</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Студия объединяет профессиональную кухню и пространство для гостей, где проходят мастер-классы, банкеты и другие мероприятия.</p>
+          <p>Кухня расположена рядом с гостевой зоной. При проектировании требовалось обеспечить воздухообмен и ограничить распространение кухонных запахов.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="prince-chef-02">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">02</span>
+          <h2 id="prince-chef-02">Работа «ДельтаСП»</h2>
+          <dl><dt>Рабочая документация</dt><dd>Разделы ОВ и ВК</dd></dl>
+        </div>
+        <div class="case-copy">
+          <p>Выполнили рабочую документацию по разделам ОВ и ВК с учётом кухонного оборудования, планировки студии и требований к предприятиям общественного питания.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="prince-chef-03">
+        <div class="case-aside">
+          <span class="case-number" aria-hidden="true">03</span>
+          <h2 id="prince-chef-03">Инженерные решения</h2>
+          
+        </div>
+        <div class="case-copy">
+          <h3>Отопление, вентиляция и кондиционирование</h3>
+          <p>Проработали приток и вытяжку с учётом режима работы кухни. Предусмотрели местное удаление воздуха у источников тепла и запахов.</p>
+          <h3>Водоснабжение и водоотведение</h3>
+          <p>Учли технологические процессы и нагрузку кухонного оборудования.</p>
+          <h3>Увязка с инфраструктурой ТРК</h3>
+          <p>Согласовали трассы с действующими коммуникациями и конструкциями здания.</p>
+        </div>
+      </section>
+      <section class="case-photos" aria-labelledby="prince-chef-photos">
+        <span class="case-number" aria-hidden="true">04</span>
+        <h2 id="prince-chef-photos">Объект в деталях</h2>
+        <p class="case-photo-label">Фотографии кулинарной студии</p>
+        <div class="mgu-gallery">
+          <figure><a href="placeholder.svg"><img src="placeholder.svg" width="948" height="1072" alt="Мастер-класс у кухонного острова" loading="lazy"></a><figcaption>Мастер-класс у кухонного острова</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="948" height="550" alt="Профессиональная кухня студии" loading="lazy"></a><figcaption>Профессиональная кухня студии</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="470" height="423" alt="Рабочее место участников мастер-класса" loading="lazy"></a><figcaption>Рабочее место участников мастер-класса</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="1920" height="1130" alt="Вывеска и вход в кулинарную студию «Принц и Повар»" loading="lazy"></a><figcaption>Вывеска и вход в студию</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="857" height="1072" alt="Санузел студии" loading="lazy"></a><figcaption>Санузел студии</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="659" height="1080" alt="Обеденная зона" loading="lazy"></a><figcaption>Обеденная зона</figcaption></figure>
+<figure><a href="placeholder.svg"><img src="placeholder.svg" width="948" height="608" alt="Рабочие острова и вытяжной зонт" loading="lazy"></a><figcaption>Рабочие острова и вытяжной зонт</figcaption></figure>
+        </div>
+      </section>
+      <p class="case-note">Инженерные системы студии увязали с технологией кухни и инфраструктурой действующего торгового комплекса.</p>
+      <div class="project-related"><a href="#riga-mall">Другие проекты в ТРК «РИГАМОЛЛ»</a></div>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="perm-school-40" data-gallery-title="Фотографии школы № 40 в Перми" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Пермь · 2026</p>
+    <h1>Капитальный ремонт МАОУ «СОШ № 40»</h1>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Общий вид здания школы № 40 в Перми" loading="lazy">
+      </a>
+      <figcaption>Общий вид здания школы № 40 в Перми</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="perm-school-40-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="perm-school-40-part-1">Итоги проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Строительно-монтажные работы завершены. Проектные решения реализованы в полном объёме. По итогам работ администрация школы направила благодарственное письмо «ДельтаСтройПроект» и главному инженеру проекта.</p>
+          <blockquote class="school-testimonial">
+            <p>«Большой опыт, компетентность, быстрое решение вопросов, возникающих в ходе работы, ответственность и доброжелательность сделали сотрудничество с заказчиком приятным, плодотворным и эффективным».</p>
+            <p>Директор МАОУ «СОШ № 40»</p>
+          </blockquote>
+        </div>
+      </section>
+      <section aria-labelledby="perm-school-40-part-2" class="case-photos">
+        <span aria-hidden="true" class="case-number">02</span>
+        <h2 id="perm-school-40-part-2">Объект в деталях</h2>
+        <h3>Фотографии и благодарственное письмо</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Вход в здание школы и конструкции кровли со стороны чердака" loading="lazy">
+            </a>
+            <figcaption>Вход в здание и конструкции кровли</figcaption>
+          </figure>
+          <figure class="mgu-gallery-illustration">
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Благодарственное письмо школы № 40 в адрес «ДельтаСтройПроект»" loading="lazy">
+            </a>
+            <figcaption>Благодарственное письмо администрации школы</figcaption>
+          </figure>
+        </div>
+      </section>
+      <div class="project-related">
+        <p>
+          <a href="#reviews">Отзывы и благодарственные письма</a>
+        </p>
+      </div>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="kushva-school-6" hidden data-gallery-title="Капитальный ремонт системы отопления школы № 6 в Кушве">
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Свердловская область · Проектная документация выдана</p>
+    <h1>Капитальный ремонт системы отопления школы № 6 в Кушве</h1>
+    <p class="case-intro">МАОУ «СОШ № 6», г. Кушва, пер. Свердлова, д. 5.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Фасад и вход в школу № 6 в Кушве" loading="lazy">
+      </a>
+      <figcaption>Фасад и вход в школу № 6 в Кушве</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="kushva-school-6-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="kushva-school-6-part-1">Задача проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Разработать проект капитального ремонта системы отопления с модернизацией узла управления и узла учёта тепловой энергии. Новое оборудование требовалось встроить в существующую систему школы с учётом технических условий теплоснабжающей организации.</p>
+        </div>
+      </section>
+      <section aria-labelledby="kushva-school-6-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="kushva-school-6-part-2">Расчётные параметры</h2>
+        </div>
+        <div class="case-copy">
+          <ul>
+            <li>Максимальная тепловая нагрузка на отопление — 0,424764 Гкал/ч, или около 494 кВт.</li>
+            <li>Максимальный расход теплоносителя — около 17 т/ч.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="kushva-school-6-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="kushva-school-6-part-3">Что сделала «ДельтаСП»</h2>
+        </div>
+        <div class="case-copy">
+          <h3>Узел управления отоплением</h3>
+          <p>Переработали схему подключения и предусмотрели регулирующее оборудование для работы системы при переменных нагрузках.</p>
+          <h3>Узел учёта тепловой энергии</h3>
+          <p>Рассчитали расход теплоносителя и подобрали теплосчётчик ТСК7 с электромагнитными расходомерами ПРЭМ. Диапазон измерений подобрали под расчётные режимы работы системы.</p>
+        </div>
+      </section>
+      <section aria-labelledby="kushva-school-6-part-4" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">04</span>
+          <h2 id="kushva-school-6-part-4">Результат</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Заказчик получил комплект проектной документации для капитального ремонта. После реализации решения позволят регулировать отопление при переменных нагрузках и точнее учитывать расход тепловой энергии.</p>
+        </div>
+      </section>
+      <div class="project-related">
+        <p>
+          <a href="#reviews">Отзывы и благодарственные письма</a>
+        </p>
+      </div>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<section class="section inner-page" data-page="reviews" data-gallery-title="Благодарственные письма заказчиков" hidden>
+  <div class="wrap stack">
+    <p class="page-kicker">Обратная связь от заказчиков</p><h1>Отзывы и благодарности</h1>
+    <div class="grid">
+      <article class="service-detail stack">
+        <h2>Школа № 40, Пермь</h2>
+        <p>Работы завершены, проектные решения реализованы. Администрация школы поблагодарила команду и главного инженера проекта за профессионализм и оперативность.</p>
+        <blockquote class="school-testimonial"><p>«Большой опыт, компетентность, быстрое решение вопросов, возникающих в ходе работы, ответственность и доброжелательность сделали сотрудничество с заказчиком приятным, плодотворным и эффективным».</p><p>Директор школы</p></blockquote>
+        <figure class="review-letter"><a class="gallery-cover" href="placeholder.svg"><img src="placeholder.svg" alt="Благодарственное письмо школы № 40 в Перми" loading="lazy"></a><figcaption>Благодарственное письмо школы № 40</figcaption></figure>
+        <p><a href="#perm-school-40">Смотреть проект школы № 40</a></p>
+      </article>
+      <article class="service-detail stack">
+        <h2>Школа № 6, Кушва</h2>
+        <p>Команда подготовила проектную документацию для капитального ремонта отопления. В письме, адресованном главному инженеру проекта, заказчик отметил профессионализм, оперативность и качество работ.</p>
+        <blockquote class="school-testimonial"><p>«Компетентность, плодотворное решение вопросов в ходе работы и доброжелательность сделали сотрудничество с заказчиком приятным, плодотворным и эффективным».</p><p>Из письма администрации школы</p></blockquote>
+        <figure class="review-letter"><a class="gallery-cover" href="placeholder.svg"><img src="placeholder.svg" alt="Благодарственное письмо школы № 6 в Кушве" loading="lazy"></a><figcaption>Благодарственное письмо школы № 6</figcaption></figure>
+        <p><a href="#kushva-school-6">Смотреть проект школы № 6</a></p>
+      </article>
+    </div>
+    <a class="button outline" href="mailto:contact@example.org?subject=Отзыв%20о%20работе">Оставить отзыв</a>
+  </div>
+</section>
+<article class="section portfolio-page case-page" data-page="magnitogorskgazstroy" hidden data-gallery-title="Реконструкция производственного здания">
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · 2026</p>
+    <h1>Реконструкция производственного здания</h1>
+    <p class="case-intro">Заказчик — ООО «Магнитогорскгазстрой». Объект — нежилое помещение № 1 главного корпуса по адресу ул. Электросети, д. 21, стр. 6.</p>
+    <p class="case-intro">Реконструкция с частичным демонтажом. Разделы КМ, КЖ, КР, АР и КМД. Авторский надзор.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Вид производственного здания" loading="lazy">
+      </a>
+      <figcaption>Вид производственного здания</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="magnitogorskgazstroy-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="magnitogorskgazstroy-part-1">Задача проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Встроить новый объём в существующий корпус после частичного демонтажа. В реконструируемой части требовалось разместить административно-бытовые и производственные помещения, предусмотрев нагрузки от технологического и грузоподъёмного оборудования.</p>
+        </div>
+      </section>
+      <section aria-labelledby="magnitogorskgazstroy-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="magnitogorskgazstroy-part-2">Как проектировали</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Демонтируемая часть была конструктивно связана с остальным корпусом. При проектировании учитывали влияние демонтажа на сохраняемые конструкции и различия в габаритах и конструктивных схемах старой и новой частей. После демонтажа обследовали фундаменты и уточнили исходные данные.</p>
+          <ul>
+            <li>Рассчитали несущие конструкции с учётом нового назначения помещений.</li>
+            <li>Разработали конструктивные решения для административно-бытовой и производственной частей и их примыкания к существующему корпусу.</li>
+            <li>Предусмотрели размещение оборудования с учётом эксплуатационных нагрузок.</li>
+            <li>Вели авторский надзор и проверяли соответствие работ проекту.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="magnitogorskgazstroy-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="magnitogorskgazstroy-part-3">Результат</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Заказчик получил комплект документации, учитывающий фактическое состояние объекта и требования производства. Реконструированную часть корпуса адаптировали под новые задачи.</p>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="kolpino-libraries" data-gallery-title="Библиотеки Колпинского района" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Санкт-Петербург · В работе</p>
+    <h1>Перепланировка библиотек Колпинского района</h1>
+    <p class="case-intro">Заказчик — СПб ГБУ «Централизованная библиотечная система Колпинского района». Проект охватывает пять библиотек в Колпино, Металлострое и Понтонном.</p>
+    <figure class="project-case-cover">
+      <a href="placeholder.svg" class="gallery-cover case-cover">
+        <img src="placeholder.svg" alt="Книжные стеллажи и проходы" loading="lazy">
+      </a>
+      <figcaption>Книжные стеллажи и проходы</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="kolpino-libraries-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="kolpino-libraries-part-1">Задача проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Разработать проектную документацию по перепланировке помещений с учётом состояния зданий, требований безопасности и работы инженерных систем. Планировки должны быть удобны для посетителей и сотрудников библиотек.</p>
+          <h3>Адреса объектов</h3>
+          <ul>
+            <li>Колпино, ул. Веры Слуцкой, д. 32</li>
+            <li>Колпино, ул. Веры Слуцкой, д. 50</li>
+            <li>Колпино, ул. Загородная, д. 55, лит. А</li>
+            <li>Металлострой, ул. Центральная, д. 14, лит. А</li>
+            <li>Понтонный, ул. Южная, д. 13, лит. А</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="kolpino-libraries-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="kolpino-libraries-part-2">Что предстоит</h2>
+        </div>
+        <div class="case-copy">
+          <ol class="stack">
+            <li>Выехать на каждый объект, выполнить обмеры и фотофиксацию, уточнить фактические планировки и состояние конструкций.</li>
+            <li>Сопоставить результаты обследований с архивной документацией и зафиксировать расхождения.</li>
+            <li>Разработать планировочные решения. Применить общие подходы там, где это позволяют назначение помещений и состояние каждого здания.</li>
+            <li>Увязать архитектурные и инженерные разделы и подготовить комплект проектной документации.</li>
+          </ol>
+        </div>
+      </section>
+      <section aria-labelledby="kolpino-libraries-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="kolpino-libraries-part-3">Библиотека на улице Веры Слуцкой, 32</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">В библиотеке по адресу Санкт-Петербург, г. Колпино, ул. Веры Слуцкой, д. 32 обследование уже завершено. Команда выполнила детальные обмеры, проверила конструкции и материалы, зафиксировала фактическую планировку помещений.</p>
+          <h3>Что предусматривает перепланировка</h3>
+          <p>Проектом предусмотрены демонтаж части перегородок, устройство новых и изменение конфигурации помещений. Для отдельных межкомнатных перегородок предусмотрено увеличение толщины. В зависимости от назначения помещений применяются гипсокартонные перегородки и кирпичная кладка с учётом требований к звукоизоляции и пожарной безопасности.</p>
+          <h3>Что учитываем при проектировании</h3>
+          <p>Обмеры и обследование позволяют сверить архивные планы с фактическими размерами, материалами перегородок и расположением коммуникаций. При перепланировке учитываем доступность для маломобильных посетителей, санитарные и эксплуатационные требования, требования к отделочным материалам и путям эвакуации.</p>
+        </div>
+      </section>
+      <section aria-labelledby="kolpino-libraries-part-4" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">04</span>
+          <h2 id="kolpino-libraries-part-4">Библиотека на улице Веры Слуцкой, 50</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Санкт-Петербург, г. Колпино, ул. Веры Слуцкой, д. 50.</p>
+          <h3>Эллиптический центральный объём</h3>
+          <p>Центральная часть здания имеет овальную форму, по её наружному периметру расположены колонны. Здесь находятся главный вход, холл и часть помещений, а лестницы связывают несколько уровней библиотеки.</p>
+          <h3>Лекторий с амфитеатром</h3>
+          <p>На втором этаже центральной части расположен лекторий с небольшой сценой. Зрительные места идут полукругом и расположены в несколько ярусов.</p>
+          <h3>Особенности обследования</h3>
+          <p>Скруглённые торцевые фасады, полукруглые лестничные объёмы и помещения сложной формы усложняют обмеры. При проектировании важно учитывать их фактическую геометрию и сопряжение с соседними помещениями.</p>
+        </div>
+      </section>
+      <section aria-labelledby="kolpino-libraries-part-5" class="case-photos">
+        <span aria-hidden="true" class="case-number">05</span>
+        <h2 id="kolpino-libraries-part-5">Объект в деталях</h2>
+        <h3>Библиотека на улице Веры Слуцкой, 32</h3>
+        <div class="mgu-gallery kolpino-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Читательская зона у окон" loading="lazy">
+            </a>
+            <figcaption>Читательская зона у окон</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Зал с книжными стеллажами" loading="lazy">
+            </a>
+            <figcaption>Зал с книжными стеллажами</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Вид на проход между залами" loading="lazy">
+            </a>
+            <figcaption>Вид на проход между залами</figcaption>
+          </figure>
+        </div>
+        <h3>Библиотека № 5</h3>
+        <div class="mgu-gallery kolpino-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Вход в библиотеку № 5" loading="lazy">
+            </a>
+            <figcaption>Вход в библиотеку № 5</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Зал с книжными стеллажами и стойкой" loading="lazy">
+            </a>
+            <figcaption>Зал с книжными стеллажами и стойкой</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Читальный зал с жёлтыми стеллажами" loading="lazy">
+            </a>
+            <figcaption>Читальный зал с жёлтыми стеллажами</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Книжные стеллажи у окна" loading="lazy">
+            </a>
+            <figcaption>Книжные стеллажи у окна</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Читальный зал с рабочими местами" loading="lazy">
+            </a>
+            <figcaption>Читальный зал с рабочими местами</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Коридор со стеклянными перегородками" loading="lazy">
+            </a>
+            <figcaption>Коридор со стеклянными перегородками</figcaption>
+          </figure>
+        </div>
+        <h3>Библиотека на улице Веры Слуцкой, 50</h3>
+        <div class="mgu-gallery kolpino-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Главный вход в детскую библиотеку" loading="lazy">
+            </a>
+            <figcaption>Главный вход в детскую библиотеку</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Скруглённый кирпичный фасад" loading="lazy">
+            </a>
+            <figcaption>Скруглённый кирпичный фасад</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Вид на библиотеку со двора" loading="lazy">
+            </a>
+            <figcaption>Вид на библиотеку со двора</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Скруглённый торец здания" loading="lazy">
+            </a>
+            <figcaption>Скруглённый торец здания</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Ярусы зрительных мест в лектории" loading="lazy">
+            </a>
+            <figcaption>Ярусы зрительных мест в лектории</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Сцена и полукруглые ряды лектория" loading="lazy">
+            </a>
+            <figcaption>Сцена и полукруглые ряды лектория</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="khinkali-wine" data-gallery-title="Материалы проекта ресторана «Хинкали &amp; Вино»" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · Проектная документация в разработке</p>
+    <h1>Ресторан «Хинкали &amp; Вино»</h1>
+    <p class="case-intro">ТЦ «ДОМ», пр. Карла Маркса, д. 210. В состав проекта входят разделы АР — архитектурные решения, КР — конструктивные решения, ВК — водоснабжение и водоотведение, ОВ — отопление и вентиляция, ЭОМ — электроснабжение и электрооборудование.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Визуализация фасада и террасы ресторана" loading="lazy">
+      </a>
+      <figcaption>Визуализация фасада и террасы ресторана</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="khinkali-wine-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="khinkali-wine-part-1">Инженерные задачи</h2>
+        </div>
+        <div class="case-copy">
+          <h3>Усиление проёмов</h3>
+          <p>В наружных стенах предусмотрено усиление существующих проёмов. При проектировании требовалось проверить нагрузки и оценить, как предложенное усиление повлияет на сохраняемые конструкции.</p>
+          <h3>Водоснабжение и водоотведение</h3>
+          <p>Точка подключения водоснабжения удалена от ресторана. По результатам гидравлического расчёта предусмотрели подбор насосного оборудования с требуемым напором. Для канализации проект учитывает жироуловители и условия сброса стоков с учётом нагрузки кухни.</p>
+          <h3>Пожарная безопасность</h3>
+          <p>Мангал предусмотрен в отдельном помещении. Проектные решения должны учесть противопожарные перегородки, огнестойкость конструкций, вентиляцию и эвакуацию. Эти решения увязаны с автоматической пожарной сигнализацией и системой оповещения и управления эвакуацией.</p>
+        </div>
+      </section>
+      <section aria-labelledby="khinkali-wine-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="khinkali-wine-part-2">Вентиляция мангальной зоны</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">При расчёте вентиляции учитывают тепловую нагрузку, удаление продуктов горения и приток воздуха взамен удаляемого. Трассы и оборудование увязывают с архитектурными и противопожарными решениями.</p>
+        </div>
+      </section>
+      <section aria-labelledby="khinkali-wine-part-3" class="case-photos">
+        <span aria-hidden="true" class="case-number">03</span>
+        <h2 id="khinkali-wine-part-3">Объект в деталях</h2>
+        <h3>Фотографии площадки</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Общий вид помещения" loading="lazy">
+            </a>
+            <figcaption>Общий вид помещения</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Воздуховоды и кабельный лоток под потолком" loading="lazy">
+            </a>
+            <figcaption>Воздуховоды и кабельный лоток под потолком</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Проход воздуховода через кирпичную стену" loading="lazy">
+            </a>
+            <figcaption>Проход воздуховода через кирпичную стену</figcaption>
+          </figure>
+        </div>
+        <h3>Визуализации интерьера</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Остеклённая входная зона и мозаичный пол" loading="lazy">
+            </a>
+            <figcaption>Остеклённая входная зона и мозаичный пол</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Подвесные светильники и озеленение в зале" loading="lazy">
+            </a>
+            <figcaption>Подвесные светильники и озеленение в зале</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Посадочная зона у окна" loading="lazy">
+            </a>
+            <figcaption>Посадочная зона у окна</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Круглый стол и посадочные места в гостевом зале" loading="lazy">
+            </a>
+            <figcaption>Круглый стол и посадочные места в гостевом зале</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Общий вид гостевого зала" loading="lazy">
+            </a>
+            <figcaption>Общий вид гостевого зала</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Отдельный зал с большим деревянным столом" loading="lazy">
+            </a>
+            <figcaption>Отдельный зал с большим деревянным столом</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="clinic-43" data-gallery-title="Материалы проекта поликлиники № 43" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Санкт-Петербург · В работе</p>
+    <h1>Капитальный ремонт поликлиники № 43 с заменой ГРЩ</h1>
+    <p class="case-intro">СПб ГБУЗ «Городская поликлиника № 43», ул. Маршала Казакова, д. 14, корп. 4, лит. А.</p>
+    <p class="case-intro">«ДельтаСП» разрабатывает проектно-сметную документацию для капитального ремонта части помещений первого этажа и модернизации инженерных систем.</p>
+    <figure class="project-case-cover">
+      <a href="placeholder.svg" class="gallery-cover case-cover">
+        <img src="placeholder.svg" alt="Фасад здания и вход в отделение скорой медицинской помощи" loading="lazy">
+      </a>
+      <figcaption>Фасад поликлиники</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="clinic-43-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="clinic-43-part-1">Обследование перед проектированием</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Команде предстоит обследовать и обмерить помещения, изучить существующие инженерные системы и оценить состояние электроснабжения, включая вводы и распределительные устройства.</p>
+        </div>
+      </section>
+      <section aria-labelledby="clinic-43-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="clinic-43-part-2">Что входит в проект</h2>
+        </div>
+        <div class="case-copy">
+          <ul>
+            <li>Архитектурно-строительные решения для ремонтируемых помещений.</li>
+            <li>Ремонт отопления и модернизация водоснабжения и водоотведения.</li>
+            <li>Ремонт внутренних сетей электроснабжения, обновление освещения и силовых сетей.</li>
+            <li>Замена главного распределительного щита и разработка схем электроснабжения.</li>
+            <li>Проверка заземления и системы уравнивания потенциалов.</li>
+            <li>Подготовка сметной документации.</li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="clinic-43-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="clinic-43-part-3">Работа в действующей поликлинике</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Часть оборудования и инженерных систем должна оставаться в работе. При проектировании предстоит учесть последовательность ремонта и замены щита, чтобы свести к минимуму перебои в работе поликлиники.</p>
+        </div>
+      </section>
+      <section aria-labelledby="clinic-43-part-4" class="case-photos">
+        <span aria-hidden="true" class="case-number">04</span>
+        <h2 id="clinic-43-part-4">Объект в деталях</h2>
+        <h3>Фотографии объекта</h3>
+        <div class="mgu-gallery">
+          <figure class="mgu-gallery-illustration">
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Элементы существующего распределительного оборудования" loading="lazy">
+            </a>
+            <figcaption>Существующее распределительное оборудование</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="nasledniki" data-gallery-title="Город профессий «Наследники»" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Московская область · ТРК «РИГАМОЛЛ»</p>
+    <h1>Город профессий «Наследники»</h1>
+    <p class="case-intro">«ДельтаСтройПроект» спроектировала инженерные системы для тематических игровых зон города профессий.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" width="1600" height="782" alt="Вход в город профессий «Наследники»" loading="lazy">
+      </a>
+      <figcaption>Вход в город профессий «Наследники»</figcaption>
+    </figure>
+    <div class="case-body">
+      <section class="case-row" aria-labelledby="nasledniki-object">
+        <div class="case-aside">
+          <h2 id="nasledniki-object">Об объекте</h2>
+        </div>
+        <div class="case-copy">
+          <p>Город профессий расположен в ТРК «РИГАМОЛЛ» по адресу: Московская область, городской округ Красногорск, 23-й километр автодороги «Балтия», дом 2.</p>
+        </div>
+      </section>
+      <section class="case-row" aria-labelledby="nasledniki-systems">
+        <div class="case-aside">
+          <h2 id="nasledniki-systems">Инженерные системы</h2>
+        </div>
+        <div class="case-copy">
+          <p>Подготовили рабочую документацию по разделам ОВ и ВК. Спроектировали отопление, вентиляцию и кондиционирование с учётом назначения помещений и присутствия посетителей. Разработали решения по водоснабжению и водоотведению.</p>
+        </div>
+      </section>
+      <section class="case-photos" aria-labelledby="nasledniki-gallery">
+        <h2 id="nasledniki-gallery">Тематические зоны</h2>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg"><img src="placeholder.svg" width="948" height="1072" alt="Игровая пекарня с витриной" loading="lazy"></a>
+            <figcaption>Пекарня</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg"><img src="placeholder.svg" width="1600" height="1280" alt="Игровой гараж с автомобилями и дорожными знаками" loading="lazy"></a>
+            <figcaption>Гараж</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg"><img src="placeholder.svg" width="1440" height="1600" alt="Вход в игровую зону «Служба спасения» с красными дверями" loading="lazy"></a>
+            <figcaption>Служба спасения</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg"><img src="placeholder.svg" width="948" height="1072" alt="Кресла и книжные шкафы под вывеской «Наследники»" loading="lazy"></a>
+            <figcaption>Зона с креслами и книжными шкафами</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg"><img src="placeholder.svg" width="1600" height="884" alt="Тематическая экспозиция с керамикой и макетами" loading="lazy"></a>
+            <figcaption>Тематическая экспозиция</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg"><img src="placeholder.svg" width="2560" height="1464" alt="Иллюстрированная схема игровых зон с логотипом «Талантика»" loading="lazy"></a>
+            <figcaption>Схема города профессий «Талантика»</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="omut" data-gallery-title="Визуализации интерьера кафе «Омут»" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · В работе</p>
+    <h1>Кафе-кальянная «Омут»</h1>
+    <p class="case-intro">Магнитогорск, пр. Металлургов, д. 12. «ДельтаСП» разрабатывает рабочую документацию по вентиляции в составе раздела ОВ.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Общая визуализация гостевого зала кафе «Омут»" loading="lazy">
+      </a>
+      <figcaption>Общая визуализация гостевого зала кафе «Омут»</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="omut-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="omut-part-1">Что уже выполнено</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Обследовали и обмерили помещения, собрали исходные данные и оценили условия для размещения вентиляционного оборудования и прокладки коммуникаций.</p>
+        </div>
+      </section>
+      <section aria-labelledby="omut-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="omut-part-2">Задача проектирования</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Организовать воздухообмен с учётом расстановки оборудования и режима эксплуатации помещения. Трассы и видимые элементы вентиляции нужно увязать с планировкой и дизайном интерьера, чтобы они не мешали гостям и не нарушали замысел дизайнеров.</p>
+          <p>При расчёте учитываем число посетителей, тепловыделения оборудования и аэрозоли в зонах курения. Прорабатываем баланс приточного и удаляемого воздуха, расположение воздухораспределителей и доступ к оборудованию для обслуживания.</p>
+        </div>
+      </section>
+      <section aria-labelledby="omut-part-3" class="case-photos">
+        <span aria-hidden="true" class="case-number">03</span>
+        <h2 id="omut-part-3">Объект в деталях</h2>
+        <h3>Визуализации будущего интерьера</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Декоративные элементы потолка и посадочная зона" loading="lazy">
+            </a>
+            <figcaption>Декоративные элементы потолка и посадочная зона</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Мягкая посадка и деревянное панно" loading="lazy">
+            </a>
+            <figcaption>Мягкая посадка и деревянное панно</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Декоративные перегородки между зонами" loading="lazy">
+            </a>
+            <figcaption>Декоративные перегородки между зонами</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Посадочные места у окна" loading="lazy">
+            </a>
+            <figcaption>Посадочные места у окна</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Барная стойка и столики" loading="lazy">
+            </a>
+            <figcaption>Барная стойка и столики</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Гостевой зал с деревянным панно" loading="lazy">
+            </a>
+            <figcaption>Гостевой зал с деревянным панно</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Посадочная зона рядом с баром" loading="lazy">
+            </a>
+            <figcaption>Посадочная зона рядом с баром</figcaption>
+          </figure>
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Вид от барной стойки в сторону входа" loading="lazy">
+            </a>
+            <figcaption>Вид от барной стойки в сторону входа</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="sbercity" data-gallery-title="Материалы проекта ангара в «СберСити»" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Красногорск · В работе</p>
+    <h1>Производственный ангар для промышленной 3D-печати</h1>
+    <p class="case-intro">ЖК «СберСити Рублёво-Архангельское», г. Красногорск. Размеры ангара — 50 × 30 × 8,5 м. Здание запроектировано с металлическим каркасом и ограждающими конструкциями из сэндвич-панелей.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Монтаж стальных ферм производственного ангара" loading="lazy">
+      </a>
+      <figcaption>Монтаж стальных ферм производственного ангара</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="sbercity-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="sbercity-part-1">Задача проектирования</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">В ангаре разместят оборудование для промышленной 3D-печати. При проектировании инженерных систем команда учитывает требования технологического оборудования, его размещение и условия эксплуатации.</p>
+        </div>
+      </section>
+      <section aria-labelledby="sbercity-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="sbercity-part-2">Пристройка для компрессорного оборудования</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">К ангару для промышленной 3D-печати проектируем отдельную компрессорную. В проекте предстоит определить категорию помещения по пожарной и взрывопожарной опасности и состав противопожарных мероприятий.</p>
+          <p>При разработке планировки учитываем отметку пола, монтажные проёмы, пути перемещения оборудования и доступ для обслуживания. Для компрессоров и ресиверов уточняем рабочие параметры и применимые требования к оборудованию под давлением.</p>
+          <p>Отдельно прорабатываем вентиляцию и защиту от шума. Конкретные решения будут зависеть от характеристик выбранного оборудования и расчётов.</p>
+        </div>
+      </section>
+      <section aria-labelledby="sbercity-part-3" class="case-photos">
+        <span aria-hidden="true" class="case-number">03</span>
+        <h2 id="sbercity-part-3">Объект в деталях</h2>
+        <h3>Фотографии</h3>
+        <div class="mgu-gallery">
+          <figure>
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Монтаж стального каркаса на площадке" loading="lazy">
+            </a>
+            <figcaption>Монтаж каркаса, вид с площадки</figcaption>
+          </figure>
+          <figure class="mgu-gallery-illustration">
+            <a href="placeholder.svg">
+              <img src="placeholder.svg" alt="Ангар и прилегающая площадка, вид сверху" loading="lazy">
+            </a>
+            <figcaption>Ангар и прилегающая площадка, вид сверху</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="lkm-lab" hidden data-gallery-title="Модернизация вентиляции лаборатории лакокрасочных материалов">
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">В работе</p>
+    <h1>Модернизация вентиляции лаборатории лакокрасочных материалов</h1>
+    <p class="case-intro">Проект охватывает лабораторию и помещения отдела разработок и сопровождения производства. На небольшой площади размещены окрасочная камера, камера солевого тумана, сушильные печи и шкафы, шкафы для хранения реактивов и рабочие места сотрудников.</p>
+    <figure class="project-case-cover case-cover-portrait">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Постер проекта модернизации вентиляции лаборатории ЛКМ" width="1024" height="1280" loading="lazy">
+      </a>
+      <figcaption>Постер проекта модернизации вентиляции лаборатории ЛКМ</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="lkm-lab-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="lkm-lab-part-1">Задача проекта</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Модернизировать местную вытяжную и общеобменную вентиляцию. При разработке и испытании покрытий в воздух могут попадать пары растворителей и других компонентов, а также частицы материалов. Цель проекта — обеспечить концентрации вредных веществ в рабочей зоне ниже предельно допустимых значений.</p>
+        </div>
+      </section>
+      <section aria-labelledby="lkm-lab-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="lkm-lab-part-2">Что предстоит</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Проработать местные вытяжки у оборудования и рассчитать баланс притока и вытяжки для всех помещений. В расчёте нужно учесть новое оборудование, дополнительные рабочие места и работу локальных вытяжек.</p>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="ski-base" data-gallery-title="Материалы проекта лыжной базы" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Положительное заключение экспертизы</p>
+    <h1>Лыжная база на 100 человек</h1>
+    <p class="case-intro">«ДельтаСП» подготовила 18 томов проектной документации. В них вошли архитектурные, конструктивные и инженерные решения, а также мероприятия по пожарной безопасности и доступности.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Визуализация фасада лыжной базы" loading="lazy">
+      </a>
+      <figcaption>Визуализация фасада лыжной базы</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="ski-base-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="ski-base-part-1">Архитектура и планировка</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">В здании предусмотрели прокат лыж и коньков, мастерскую по ремонту снаряжения, мужскую и женскую раздевалки с душевыми, медицинский и массажный кабинеты, административный блок и служебно-бытовые помещения. В разделе АР проработали планировки, фасады, отделку и организацию пространства.</p>
+        </div>
+      </section>
+      <section aria-labelledby="ski-base-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="ski-base-part-2">Конструктивные решения</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Запроектировали металлический каркас из колонн и балок. Для основной части наружных стен предусмотрели трёхслойные сэндвич-панели, а для фундаментов разных частей здания — монолитные ростверки по буронабивным сваям и ленточный фундамент из блоков ФБС.</p>
+          <p>При расчётах учитывали снеговую нагрузку 2,4 кПа, нормативное ветровое давление 0,38 кПа и нормативную глубину промерзания грунта 1,95 м.</p>
+        </div>
+      </section>
+      <section aria-labelledby="ski-base-part-3" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">03</span>
+          <h2 id="ski-base-part-3">Результат</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Проектная документация получила положительное заключение Челябинской государственной экспертизы.</p>
+        </div>
+      </section>
+      <section aria-labelledby="ski-base-part-4" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">04</span>
+          <h2 id="ski-base-part-4">Пожарная безопасность и ГОиЧС</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">По проекту здание относится к классу функциональной пожарной опасности Ф3.6, имеет IV степень огнестойкости и класс конструктивной пожарной опасности С0. Помещение проката, сушки и хранения обуви, а также мастерская отнесены к категории В2. Для них предусмотрены противопожарные перегородки 1-го типа и противопожарные двери.</p>
+          <h3>Дымоудаление и пожарная автоматика</h3>
+          <p>Для помещений категории В2 предусмотрена вытяжная противодымная вентиляция с дымоприёмными устройствами под потолком, клапанами EI 45, огнестойкими воздуховодами и вентилятором с пределом огнестойкости 120 минут. Отдельная приточная система компенсирует удаляемый воздух.</p>
+          <p>По сигналу пожарной автоматики запускается дымоудаление и отключаются общеобменная вентиляция и кондиционирование. В проект включены автоматическая пожарная сигнализация с дымовыми извещателями и система оповещения и управления эвакуацией 2-го типа.</p>
+          <h3>Эвакуация и действия при ЧС</h3>
+          <p>Проработали пути эвакуации, выходы, противопожарные преграды и оповещение людей. Эти решения увязали с архитектурой, конструкциями и инженерными системами здания.</p>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="tagil-competence" hidden>
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Нижний Тагил · В работе</p>
+    <h1>Капитальный ремонт комплекса зданий в Нижнем Тагиле</h1>
+    <p class="case-intro">Объект расположен по адресу ул. Индустриальная, д. 66. Комплекс включает шесть зданий — А, А1, А2, А3, А4 и А5. После капитального ремонта здесь разместится Центр профессиональных компетенций на базе Нижнетагильского горно-металлургического колледжа.</p>
+    <div class="case-body">
+      <section aria-labelledby="tagil-competence-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="tagil-competence-part-1">Что входит в работу</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">«ДельтаСП» разрабатывает рабочую документацию по архитектурным и конструктивным решениям, инженерным системам, технологии, пожарной безопасности и организации строительства.</p>
+          <ul>
+            <li>Подготовить рабочие чертежи и схемы, детализировав проектные решения для строительных и монтажных работ.</li>
+            <li>Проработать инженерные системы и технологические решения с учётом особенностей каждого здания.</li>
+            <li>Согласовать решения между разделами и оформить комплект рабочей документации по требованиям СПДС, указанным для проекта.</li>
+          </ul>
+          <p>Отдельная задача по договору — разработка ПКУТ.</p>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<article class="section portfolio-page case-page" data-page="jaguar-fitness" hidden data-gallery-title="Фитнес-центр «ЯгуаR»">
+  <div class="wrap">
+    <a href="#projects" class="case-back">К портфолио</a>
+    <p class="eyebrow">Магнитогорск · ТРК «Семейный парк»</p>
+    <h1>Фитнес-центр «ЯгуаR»</h1>
+    <p class="case-intro">При переустройстве помещения под фитнес-центр потребовалось адаптировать инженерные системы к нагрузкам тренировочных залов и режиму работы оборудования.</p>
+    <figure class="project-case-cover">
+      <a class="gallery-cover case-cover" href="placeholder.svg">
+        <img src="placeholder.svg" alt="Коллаж тренировочных залов и зоны ресепшена фитнес-центра «ЯгуаR»" loading="lazy">
+      </a>
+      <figcaption>Коллаж тренировочных залов и зоны ресепшена фитнес-центра «ЯгуаR»</figcaption>
+    </figure>
+    <div class="case-body">
+      <section aria-labelledby="jaguar-fitness-part-1" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">01</span>
+          <h2 id="jaguar-fitness-part-1">Инженерные решения</h2>
+        </div>
+        <div class="case-copy">
+          <h3>Вентиляция</h3>
+          <p>В проекте предусмотрели увеличение мощности существующей системы вентиляции с учётом посещаемости, тепловыделений во время тренировок и потребности в свежем воздухе.</p>
+          <h3>Кондиционирование</h3>
+          <p>Предусмотрели кондиционирование залов с учётом тепловыделений от посетителей и оборудования.</p>
+          <h3>Электроснабжение</h3>
+          <p>Учли инфракрасные кабины при расчёте электрических нагрузок и разработке схем электроснабжения.</p>
+        </div>
+      </section>
+      <section aria-labelledby="jaguar-fitness-part-2" class="case-row">
+        <div class="case-aside">
+          <span aria-hidden="true" class="case-number">02</span>
+          <h2 id="jaguar-fitness-part-2">Шум и ударные нагрузки</h2>
+        </div>
+        <div class="case-copy">
+          <p class="case-lead">Отдельной задачей было снизить передачу шума и ударных нагрузок от тренажёров и прыжков во время групповых занятий на конструкции здания ТРК.</p>
+        </div>
+      </section>
+    </div>
+    <a class="button outline return-projects" href="#projects">← Ко всем проектам</a>
+  </div>
+</article>
+<section class="section inner-page" data-page="partners" hidden>
+  <div class="wrap">
+    <p class="page-kicker">Инженерные решения и оборудование</p><h1>Партнёры</h1>
+    <p>Работаем с поставщиками и производителями оборудования для вентиляции, отопления, водоснабжения и учёта ресурсов.</p>
+    <div class="partners-grid">
+      <article class="partner-card">
+        <div class="partner-logo"><img src="placeholder.svg" alt="" width="100" height="102"></div>
+        <h2>Магнитогорский центр энергосбережения</h2>
+        <p>Проектирует, монтирует и обслуживает узлы учёта тепла и воды. Поставляет приборы учёта и оборудование для тепло- и водоснабжения.</p>
+      </article>
+      <article class="partner-card">
+        <div class="partner-logo"><img src="placeholder.svg" alt="" width="338" height="273"></div>
+        <h2>ВЕНТЕРА-КЛИМАТ</h2>
+        <p>Магнитогорская компания поставляет оборудование для вентиляции, кондиционирования и отопления. Монтирует, обслуживает и ремонтирует климатические системы.</p>
+      </article>
+      <article class="partner-card">
+        <div class="partner-logo partner-logo-dark"><img src="placeholder.svg" alt="" width="70" height="15"></div>
+        <h2>ВЕЗА</h2>
+        <p>Российский производитель вентиляционного и климатического оборудования. Выпускает вентиляционные установки, вентиляторы, холодильное оборудование и противопожарные клапаны.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section inner-page" data-page="contacts" hidden>
+  <div class="wrap stack">
+    <p class="page-kicker">Работаем по всей России</p><h1>Контакты</h1>
+    <p>Расскажите о задаче, пришлите техническое задание или договоритесь о консультации.</p>
+    <div class="grid contact-grid">
+      <article class="service-detail"><h2>Телефон и почта</h2>
+        <p>Позвоните, чтобы обсудить задачу. Техническое задание и исходные материалы можно отправить на почту.</p>
+        <p><a href="#contacts">Телефон не указан</a><br><a href="mailto:contact@example.org">contact@example.org</a></p>
+      </article>
+      <article class="service-detail"><h2>Личные сообщения</h2>
+        <p>Напишите напрямую, если хотите задать вопрос или обсудить проект в переписке.</p>
+        <p><a href="#contacts">Telegram</a> · <a href="#contacts">WhatsApp</a> · <a href="#contacts">MAX</a></p>
+      </article>
+      <article class="service-detail"><h2>Telegram-блог</h2>
+        <p>Публикуем материалы о проектах и работе команды.</p>
+        <a href="#contacts">Читать блог</a>
+      </article>
+      <article class="service-detail"><h2>Telegram-бот</h2>
+        <p>Оставьте заявку или задайте вопрос через бота.</p>
+        <a href="#contacts">Открыть бота</a>
+      </article>
+    </div>
+    <a class="button" href="#request">Оставить заявку</a>
+  </div>
+</section>
+<section class="section inner-page" data-page="documents" hidden>
+  <div class="wrap stack">
+    <h1>Документы</h1>
+    <ul class="document-list">
+      <li><a href="#privacy">Политика обработки персональных данных</a></li>
+      <li><a href="#consent">Согласие на обработку персональных данных</a></li>
+    </ul>
+    <p>Чтобы запросить лицензии, документы СРО или пример договора, <a href="mailto:contact@example.org?subject=Запрос%20документов">напишите нам</a>.</p>
+  </div>
+</section>
+<section class="section" data-page="privacy" hidden>
+  <div class="wrap stack">
+    <h1>Политика обработки персональных данных</h1>
+    <p>Сайт example.org · ООО «ДельтаСтройПроект»</p>
+    <h2>1. Оператор и область применения</h2>
+    <p>Реквизиты оператора исключены из демонстрационной версии.</p>
+    <p>1.2. Политика определяет, как оператор обрабатывает персональные данные посетителей сайта, которые отправляют заявку через форму на example.org. Оператор руководствуется Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+    <p><a href="#consent">Текст согласия на обработку персональных данных</a></p>
+    <h2>2. Цель и основание обработки</h2>
+    <p>2.1. Оператор использует данные, чтобы рассмотреть заявку, уточнить сведения о проекте, связаться с заявителем и подготовить ответ или предложение.</p>
+    <p>2.2. Основание обработки — согласие заявителя, которое он даёт отдельной отметкой в форме перед её отправкой.</p>
+    <h2>3. Состав данных и способы обработки</h2>
+    <p>3.1. Оператор обрабатывает имя, номер телефона и (или) адрес электронной почты, сведения о заявителе в описании проекта и в приложенных по его выбору файлах. В CRM фиксируются дата поступления и статус заявки. Прикладывайте только материалы, необходимые для рассмотрения обращения. Если они содержат персональные данные других лиц, предварительно уберите такие сведения либо убедитесь, что у вас есть законное основание для их предоставления.</p>
+    <p>3.2. Оператор собирает, записывает, хранит, уточняет и использует данные с помощью сайта и CRM, а также блокирует, удаляет и уничтожает их. Администратор может просматривать материалы заявки, скачивать вложения и отвечать на указанный заявителем адрес электронной почты.</p>
+    <h2>4. Передача и защита данных</h2>
+    <p>4.1. Доступ к заявкам и вложениям в CRM предоставляется администратору после входа в систему. Оператор ограничивает доступ к данным и использует защищённое соединение HTTPS для работы с CRM.</p>
+    <p>4.2. Для размещения сайта и CRM оператор использует услуги хостинга «Джино». При ответе по электронной почте почтовые сервисы обрабатывают адрес получателя, текст ответа и приложенные к нему файлы. Оператор предоставляет данные в объёме, необходимом для соответствующей операции, и в случаях, предусмотренных законодательством.</p>
+    <h2>5. Сроки хранения и уничтожение</h2>
+    <p>5.1. Заявки и вложения хранятся в рабочей CRM до достижения цели обработки, в пределах 30 календарных дней с даты поступления заявки. Срок хранения резервной копии CRM составляет до 60 календарных дней с даты её создания.</p>
+    <p>5.2. Оператор прекращает обработку и уничтожает данные в сроки, предусмотренные статьёй 21 Федерального закона № 152-ФЗ, если отсутствует иное законное основание для обработки. Если уничтожить данные в установленные сроки технически невозможно, оператор блокирует их и обеспечивает уничтожение в порядке, предусмотренном частью 6 статьи 21. При восстановлении из резервной копии оператор исключает возврат в рабочую CRM данных, подлежащих уничтожению.</p>
+    <p>5.3. Переписка по заявке обрабатывается в пределах цели рассмотрения обращения. Если для дальнейшего хранения переписки есть самостоятельное законное основание, срок определяется с учётом этого основания.</p>
+    <h2>6. Права заявителя и порядок обращения</h2>
+    <p>6.1. Заявитель вправе получить сведения об обработке своих персональных данных, потребовать их уточнения, блокирования, прекращения обработки или уничтожения при наличии соответствующих оснований, а также отозвать согласие.</p>
+    <p>6.2. Обращение можно направить на <a href="mailto:contact@example.org">contact@example.org</a> или по почтовому адресу оператора. Укажите, что требуется сделать, и сведения, по которым можно найти заявку. Оператор рассматривает обращения в сроки и порядке, предусмотренных статьями 14, 20 и 21 Федерального закона № 152-ФЗ. Действия оператора можно обжаловать в Роскомнадзоре или в суде.</p>
+    <h2>7. Файлы cookie</h2>
+    <p>CRM использует служебный файл cookie для поддержания сеанса администратора после входа. Сеанс действует до 8 часов и завершается при выходе из CRM.</p>
+    <h2>8. Изменение политики</h2>
+    <p>Оператор публикует действующую редакцию политики на сайте example.org. При обновлении документа указывается дата вступления новой редакции в силу. К обработке данных применяется законодательство Российской Федерации.</p>
+  </div>
+</section>
+<section class="section" data-page="consent" hidden>
+  <div class="wrap stack">
+    <h1>Согласие на обработку персональных данных</h1>
+    <p>Редакция от 28 ноября 2026 года</p>
+    <h2>Оператор и цель</h2>
+    <p>Реквизиты оператора исключены из демонстрационной версии.</p>
+    <h2>Данные и действия с ними</h2>
+    <p>Согласие распространяется на моё имя, номер телефона и (или) адрес электронной почты, а также на сведения обо мне в описании проекта и файлах, которые я прикладываю к заявке. Оператор может собирать, записывать, хранить, уточнять, использовать, блокировать, удалять и уничтожать эти данные с помощью сайта и CRM. Если я укажу адрес электронной почты, администратор может отправить на него ответ из CRM. При отправке почтовые сервисы обрабатывают адрес получателя, текст ответа и вложения к письму.</p>
+    <h2>Срок и отзыв</h2>
+    <p>Согласие действует до достижения цели обработки или до его отзыва, но не более 30 календарных дней с даты поступления заявки. Заявка и вложения хранятся в рабочей CRM в пределах этого срока. Резервные копии хранятся до 60 календарных дней с даты создания каждой копии. Оператор прекращает обработку и уничтожает данные в порядке, описанном в <a href="#privacy">политике обработки персональных данных</a>, с учётом требований закона.</p>
+    <p>Чтобы отозвать согласие, я могу написать на <a href="mailto:contact@example.org">contact@example.org</a>. Я подтверждаю согласие отдельной отметкой в форме перед отправкой заявки.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-layout">
+    <div class="footer-company">
+      <a class="footer-brand" href="#home"><img src="placeholder.svg" width="64" height="54" alt=""><span class="brand">ДельтаСтройПроект</span></a>
+      <p>ООО «ДельтаСтройПроект»</p>
+      <p>Реквизиты оператора исключены из демонстрационной версии.</p>
+      <p>Реквизиты оператора исключены из демонстрационной версии.</p>
+    </div>
+    <nav aria-label="Информация о компании">
+      <p class="footer-heading">Компания</p>
+      <a href="#partners">Партнёры</a>
+      <a href="#reviews">Отзывы и благодарности</a>
+      <a href="#documents">Документы</a>
+    </nav>
+    <nav aria-label="Материалы">
+      <p class="footer-heading">Материалы</p>
+      <a href="#news">Статьи и новости</a>
+      <a href="#privacy">Политика обработки персональных данных</a>
+    </nav>
+    <div class="footer-contacts" id="footer-contacts">
+      <p class="footer-heading">Связаться</p>
+      <a href="mailto:contact@example.org">contact@example.org</a>
+      <div class="footer-social">
+        <a href="#contacts" aria-label="Telegram-бот" title="Telegram-бот"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v4h5l3 3v9l-3 3H6l-3-3V9l3-3h5zM7 11v3h3v-3zm7 0v3h3v-3z" fill-rule="evenodd"/></svg></a>
+        <a href="#contacts" aria-label="Telegram-канал" title="Telegram-канал"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h5l11-5v16L8 15H3a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1Zm2 7h4l2 4H7Zm16-7h2v6h-2z"/></svg></a>
+        <a href="#contacts" aria-label="Написать в Telegram" title="Написать в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 2 10c-.9.4-.9 1 .2 1.3l5 1.6L19 5.5 9.5 15l-.4 5c.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.4.2 1.6-.8L22.7 3c.2-.9-.3-1.2-.7-1Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom"><small>© 2026 ООО «ДельтаСтройПроект»</small><small>Все права защищены</small></div>
+</footer>
+<template id="featured-projects">
+    <a class="project" href="#sample">
+      <img src="placeholder.svg" alt="Главное здание МГУ" loading="lazy">
+      <time class="project-year" datetime="2018">2018</time>
+      <div>
+        <small>Реконструкция</small>
+        <h3>Комплекс зданий МГУ им. М.В. Ломоносова</h3>
+        <p>г. Москва</p>
+      </div>
+    </a>
+    <a class="project" href="#prityazhenie">
+      <img src="placeholder.svg" alt="Готовый фасад арт-квартала «Притяжение»" loading="lazy">
+      <time class="project-year" datetime="2026">2026</time>
+      <div><small>Инженерные системы переговорной зоны</small><h3>Арт-квартал «Притяжение»</h3><p>г. Магнитогорск</p></div>
+    </a>
+    <a class="project" href="#spask">
+      <img src="placeholder.svg" alt="Учебный корпус Санкт-Петербургского архитектурно-строительного колледжа" loading="lazy">
+      <time class="project-year" datetime="2025">2025</time>
+      <div><small>Противодымная вентиляция</small><h3>Учебный корпус СПб ГБПОУ «СПАСК»</h3><p>г. Санкт-Петербург</p></div>
+    </a>
+    <a class="project" href="#perm-school-40">
+      <img src="placeholder.svg" alt="Здание школы № 40 в Перми" loading="lazy">
+      <time class="project-year" datetime="2026">2026</time>
+      <div><small>Капитальный ремонт</small><h3>МАОУ «СОШ № 40»</h3><p>г. Пермь</p></div>
+    </a>
+    <a class="project" href="#magnitogorskgazstroy">
+      <img src="placeholder.svg" alt="Производственное здание в Магнитогорске" loading="lazy">
+      <time class="project-year" datetime="2026">2026</time>
+      <div><small>Проектирование и авторский надзор</small><h3>Реконструкция здания ООО «Магнитогорскгазстрой»</h3><p>г. Магнитогорск</p></div>
+    </a>
+</template>
+<dialog class="gallery-viewer" id="project-viewer" aria-label="Галерея проекта">
+  <button class="gallery-close" type="button" aria-label="Закрыть галерею" autofocus>×</button>
+  <button class="gallery-previous" type="button" aria-label="Предыдущее изображение">←</button>
+  <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+  <button class="gallery-next" type="button" aria-label="Следующее изображение">→</button>
+</dialog>
+<script src="site.js" defer></script></body></html>

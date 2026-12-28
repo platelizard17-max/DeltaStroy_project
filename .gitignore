@@ -1,0 +1,13 @@
+data/
+.env*
+*.env
+*.sqlite*
+*.db
+*.log
+node_modules/
+.DS_Store
+*.zip
+*.pdf
+*.jpg
+*.png
+*.webp
